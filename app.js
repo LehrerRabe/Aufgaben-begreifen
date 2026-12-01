@@ -103,9 +103,11 @@ import { startePozentstreifen, starteKreisdiagramm, starteKommaRutsche, starteDe
 import { starteMittelwert, starteStabzuege, starteQuersumme, starteMillion, starteSpiegelgerade, starteAlgebraKacheln } from './werk-zahlen.js';
 import { starteWinkelsumme, starteKreuzung, starteZirkel, starteFlaechenUmbau, starteQuadernetz, starteBallonwaage, starteDrehen, starteZweiWuerfel } from './werk-geometrie.js';
 import { starteVerbMagnet, starteAnhaenger, starteScheinwerfer, starteWeichen, starteVerwandlung, starteHoerensagen } from './werk-deutsch.js';
+import { starteWerkzeugkasten, starteSchatzkiste, starteFugen, starteKamera, starteKamerafahrt, startePresse, starteUeberarbeiten } from './werk-deutsch2.js';
 
 /** Bausteine, die ohne Aufgabenwahl direkt starten. */
 const DIREKT = {
+  werkzeugkasten: starteWerkzeugkasten, schatzkiste: starteSchatzkiste, fugen: starteFugen, erzaehlkamera: starteKamera, kamerafahrt: starteKamerafahrt, saftpresse: startePresse, ueberarbeiten: starteUeberarbeiten,
   verbmagnet: starteVerbMagnet, anhaenger: starteAnhaenger, scheinwerfer: starteScheinwerfer, weichen: starteWeichen, verwandlung: starteVerwandlung, hoerensagen: starteHoerensagen,
   winkelsumme: starteWinkelsumme, kreuzung: starteKreuzung, zirkel: starteZirkel, flaechenumbau: starteFlaechenUmbau, quadernetz: starteQuadernetz, ballonwaage: starteBallonwaage, drehen: starteDrehen, zweiwuerfel: starteZweiWuerfel,
   mittelwert: starteMittelwert, stabzuege: starteStabzuege, quersumme: starteQuersumme, million: starteMillion, spiegelgerade: starteSpiegelgerade, algebrakacheln: starteAlgebraKacheln,

@@ -316,6 +316,9 @@ export const MENUE = {
             { id: 'dassdas', titel: 'das oder dass?', text: 'Die Ersatzprobe', bild: 'dassdas', farbe: '#7a3cc2', modul: 'dassdas' },
             { id: 'vokallaenge', titel: 'Lang oder kurz?', text: 'Das Gummiband: ie/i, ß/ss', bild: 'vokallaenge', farbe: '#e0457b', modul: 'vokallaenge' },
             { id: 'verwandlung', titel: "Die Verwandlungsmaschine", text: "Wann wird ein Wort zum Nomen? Mit Fehlalarmen", bild: 'verwandlung', farbe: '#5a46f0', modul: 'verwandlung' },
+            { id: 'werkzeugkasten', titel: "Der Werkzeugkasten", text: "Schwingen, Verlängern, Ableiten, Merken", bild: 'werkzeugkasten', farbe: '#2f6fe4', modul: 'werkzeugkasten' },
+            { id: 'schatzkiste', titel: "Merkwörter-Schatzkiste", text: "Anschauen, zuklappen, schreiben – drei Fächer", bild: 'schatzkiste', farbe: '#b07b00', modul: 'schatzkiste' },
+            { id: 'fugen', titel: "Wörter an der Fuge", text: "Fahr|rad, Schiff|fahrt – doppelte Buchstaben", bild: 'fugen', farbe: '#e8a317', modul: 'fugen' },
           ],
         },
         {
@@ -337,6 +340,8 @@ export const MENUE = {
           farbe: '#13a39b',
           kinder: [
             { id: 'textmapping', titel: 'Textmapping', text: 'Überschriften, Schlüsselwörter, Text-Karte', bild: 'textmapping', farbe: '#13a39b', modul: 'textmapping' },
+            { id: 'kamera', titel: "Die Erzähl-Kamera", text: "Innensicht oder Außensicht? Ich- oder Er-Form (mit Theo)", bild: 'erzaehlkamera', farbe: '#13a3a8', modul: 'erzaehlkamera' },
+            { id: 'saftpresse', titel: "Die Saftpresse", text: "Zusammenfassen: Saft oder Fruchtfleisch? (mit Theo)", bild: 'saftpresse', farbe: '#e8590c', modul: 'saftpresse' },
           ],
         },
         {
@@ -362,6 +367,8 @@ export const MENUE = {
           kinder: [
             { id: 'spannungsberg', titel: 'Spannungsberg', text: 'Erzählungen ordnen', bild: 'spannungsberg', farbe: '#2a9d5c', modul: 'spannungsberg' },
             { id: 'argument', titel: 'Argumentieren', text: 'Der Tisch mit drei Beinen', bild: 'argument', farbe: '#d7263d', modul: 'argument' },
+            { id: 'kamerafahrt', titel: "Kamerafahrt: ein Bild beschreiben", text: "Von oben nach unten – mit Bildern aus Theo", bild: 'kamerafahrt', farbe: '#0e7490', modul: 'kamerafahrt' },
+            { id: 'ueberarbeiten', titel: "Überarbeitungs-Werkstatt", text: "Schere, Kleber, Lupe, Pumpe, Tauschkiste", bild: 'ueberarbeiten', farbe: '#7a3cc2', modul: 'ueberarbeiten' },
           ],
         },
       ],

@@ -159,6 +159,13 @@ export const JAHRGAENGE = {
   'deutsch.satzbau.weichen': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Haupt- und Nebensatz, Konjunktionen, Kommasetzung" },
   'deutsch.rechtschreibung.verwandlung': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Groß- und Kleinschreibung, Nominalisierung" },
   'deutsch.wortarten.hoerensagen': { jg: [7, 8], quelle: "KLP Deutsch, Kl. 7–8: indirekte Rede, Konjunktiv I – Zuordnung bitte prüfen" },
+  'deutsch.rechtschreibung.werkzeugkasten': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Rechtschreibstrategien (Verlängern, Ableiten, Merkwörter)" },
+  'deutsch.rechtschreibung.schatzkiste': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Rechtschreibstrategien, Merkwörter, Abschreiben/Kontrollieren" },
+  'deutsch.rechtschreibung.fugen': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Wortbausteine, morphologische Rechtschreibstrategien" },
+  'deutsch.lesen.kamera': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Erzähltexte untersuchen (Erzähler, Figuren) – Begriff „Innensicht“ bitte prüfen" },
+  'deutsch.schreiben.kamerafahrt': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Beschreiben (Gegenstände, Bilder) in sinnvoller Reihenfolge" },
+  'deutsch.lesen.saftpresse': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Texte zusammenfassen, wichtige Informationen entnehmen" },
+  'deutsch.schreiben.ueberarbeiten': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Texte überarbeiten (Satzanfänge, treffende Wörter, Verknüpfungen)" },
 };
 
 /** Jahrgänge einer Kachel oder (bei Ordnern) aller Kacheln darunter. */
