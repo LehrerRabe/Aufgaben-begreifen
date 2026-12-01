@@ -145,6 +145,14 @@ export const JAHRGAENGE = {
   'mathematik.stellenwerte.million': { jg: [5], quelle: "Kl. 5 · Natürliche Zahlen: Stellenwerttafel, große Zahlen darstellen" },
   'mathematik.rational.spiegel': { jg: [6, 7], quelle: "Kl. 6 · Zahlbereichserweiterung: ganze Zahlen · Kl. 7 · rationale Zahlen ordnen, Betrag" },
   'mathematik.terme.kacheln': { jg: [7], quelle: "Kl. 7 · Terme: Terme zusammenfassen, ausmultiplizieren (Kacheln: Zuordnung nicht geprüft)" },
+  'mathematik.symmetrie.winkelsumme': { jg: [7], quelle: "Kl. 7 · Geometrie: Winkelsätze (Winkelsumme im Dreieck) – Zuordnung bitte prüfen" },
+  'mathematik.symmetrie.kreuzung': { jg: [7], quelle: "Kl. 7 · Geometrie: Winkel an Geradenkreuzungen (Scheitel-, Neben-, Stufen-, Wechselwinkel) – Zuordnung bitte prüfen" },
+  'mathematik.symmetrie.zirkel': { jg: [7], quelle: "Kl. 7 · Geometrie: Dreiecke konstruieren (SSS), Dreiecksungleichung – Zuordnung bitte prüfen" },
+  'mathematik.flaechen.umbau': { jg: [7, 8], quelle: "Kl. 7/8 · Geometrie: Flächeninhalt von Parallelogramm und Trapez – Zuordnung bitte prüfen" },
+  'mathematik.koerper.oberflaeche': { jg: [5], quelle: "Erprobungsstufe · Oberflächeninhalt und Volumen von Quadern; Netze von Quadern" },
+  'mathematik.terme.ballonwaage': { jg: [7], quelle: "Kl. 7 · Terme und Gleichungen: lineare Gleichungen lösen (Äquivalenzumformungen)" },
+  'mathematik.symmetrie.drehen': { jg: [6], quelle: "Kl. 6 · Muster und Figuren: Verschiebungen, Drehungen, Punkt- und Achsenspiegelungen" },
+  'mathematik.zufall.zweiwuerfel': { jg: [7, 8], quelle: "Kl. 7/8 · Wahrscheinlichkeit: Laplace-Experimente, mehrstufige Zufallsexperimente – Zuordnung bitte prüfen" },
 };
 
 /** Jahrgänge einer Kachel oder (bei Ordnern) aller Kacheln darunter. */

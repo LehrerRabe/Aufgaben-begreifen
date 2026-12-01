@@ -110,6 +110,10 @@ export const MENUE = {
             { id: 'koordinaten', titel: 'Koordinaten-Steckbrett', text: 'Punkte stecken, ablesen, verschieben', bild: 'koordinaten', farbe: '#f29a12', modul: 'koordinaten' },
             { id: 'dreiecke', titel: 'Dreiecke und Geraden', text: 'Besondere Dreiecke, parallel, senkrecht', bild: 'dreiecke', farbe: '#7a3cc2', modul: 'dreiecke' },
             { id: 'winkel', titel: 'Winkel', text: 'Drehen, vergleichen, schätzen', bild: 'winkel', farbe: '#f07d2a', modul: 'winkel' },
+            { id: 'winkelsumme', titel: "Winkelsumme", text: "Ecken abreißen – Dreieck und Viereck", bild: 'winkelsumme', farbe: '#d7263d', modul: 'winkelsumme' },
+            { id: 'kreuzung', titel: "Winkel an Geradenkreuzungen", text: "Scheitel-, Neben-, Stufen-, Wechselwinkel", bild: 'kreuzung', farbe: '#e8a317', modul: 'kreuzung' },
+            { id: 'zirkel', titel: "Zirkel-Werkstatt", text: "Dreieck aus drei Seiten – und wann es nicht geht", bild: 'zirkel', farbe: '#2f6fe4', modul: 'zirkel' },
+            { id: 'drehen', titel: "Drehen und Verschieben", text: "Pfeile, Drehzentrum, Drehsymmetrie", bild: 'drehen', farbe: '#0e7490', modul: 'drehen' },
           ],
         },
         {
@@ -123,6 +127,7 @@ export const MENUE = {
             { id: 'zerlegen', titel: 'Zerlegen und Ergänzen', text: 'Dreiecke und zusammengesetzte Figuren', bild: 'zerlegen', farbe: '#e0457b', modul: 'zerlegen' },
             { id: 'umfang', titel: 'Umfang mit der Schnur', text: 'Herumlegen und gerade ziehen', bild: 'umfang', farbe: '#2f6fe4', modul: 'umfang' },
             { id: 'einheiten', titel: 'Flächeneinheiten', text: 'Mit der Lupe: 1 dm² = 100 cm²', bild: 'einheiten', farbe: '#16a974', modul: 'einheiten' },
+            { id: 'umbau', titel: "Parallelogramm und Trapez", text: "Dreieck abschneiden, Kopie drehen", bild: 'flaechenumbau', farbe: '#7a3cc2', modul: 'flaechenumbau' },
           ],
         },
         {
@@ -136,6 +141,7 @@ export const MENUE = {
             { id: 'quader', titel: 'Quader füllen', text: 'Volumen mit Würfeln: V = a · b · c', bild: 'quader', farbe: '#e0457b', modul: 'quader' },
             { id: 'ansichten', titel: 'Würfelbauten', text: 'Von vorne, von der Seite, von oben', bild: 'ansichten', farbe: '#2f6fe4', modul: 'ansichten' },
             { id: 'raum', titel: 'Raumvorstellung', text: 'Würfel kippen, Bauplan, Körper erkennen', bild: 'raum', farbe: '#e8890c', modul: 'raum' },
+            { id: 'oberflaeche', titel: "Quadernetz und Oberfläche", text: "Gegenseiten finden, O = 2ab + 2ac + 2bc", bild: 'quadernetz', farbe: '#0e9f6e', modul: 'quadernetz' },
           ],
         },
         {
@@ -230,6 +236,7 @@ export const MENUE = {
           kinder: [
             { id: 'muster', titel: 'Terme und Gleichungen', text: 'Wachsende Muster, Gleichungswaage', bild: 'terme', farbe: '#2f6fe4', modul: 'terme' },
             { id: 'kacheln', titel: "Algebra-Kacheln", text: "Nullpaare entfernen, a · (x + b) als Rechteck", bild: 'algebrakacheln', farbe: '#16a974', modul: 'algebrakacheln' },
+            { id: 'ballonwaage', titel: "Waage mit Ballons", text: "Gleichungen mit negativen Zahlen lösen", bild: 'ballonwaage', farbe: '#7a3cc2', modul: 'ballonwaage' },
           ],
         },
         {
@@ -240,6 +247,7 @@ export const MENUE = {
           farbe: '#a64ad6',
           kinder: [
             { id: 'versuche', titel: 'Zufall untersuchen', text: 'Oft drehen, Baumdiagramm', bild: 'zufall', farbe: '#a64ad6', modul: 'zufall' },
+            { id: 'zweiwuerfel', titel: "Zwei Würfel", text: "Augensumme: würfeln und die 36er-Tafel", bild: 'zweiwuerfel', farbe: '#d6336c', modul: 'zweiwuerfel' },
           ],
         },
       ],
