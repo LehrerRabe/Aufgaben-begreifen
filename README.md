@@ -197,7 +197,7 @@ Ergänzungen in anderen Ordnern: **Größen schätzen** (Stützpunkte, Balkenwaa
   *Term finden* – drei Wertepaare einer Maschine, gesucht y = a · x + b; „Mit neuem x testen“.
 - **Darstellungs-Werkstatt** (`darstellungen.js`, Multirepräsentation): *Erkunden* – proportional (y = q · x), antiproportional (y = k : x), mit Grundgebühr (y = m · x + b) mit Situation, Formel, Tabelle und Graph; Regler für Parameter und x, im Graphen ziehen oder in der Tabelle tippen; Prüfzeile y : x bzw. x · y.
   *Zuordnen* – zu einer Situation passende Formel, Tabelle und Graph aus je drei Karten wählen.
-  *Tabellenkalkulation* – kleines Rechenblatt: Formel in B2 (z. B. =1,5*A2+4), „nach unten ausfüllen“ (relativer Bezug wandert mit), Punktdiagramm; Prüfen gegen die Sachaufgabe.
+  *Tabellenkalkulation* – kleines Rechenblatt: Formeln Zelle für Zelle von B2 bis B9 (z. B. =1,5*A2+4, dann =1,5*A3+4 …); „Nächste Zelle“ oder Enter trägt ein und springt eine Zelle tiefer; Punktdiagramm; Prüfen gegen die Sachaufgabe.
 - **Graphen-Geschichten** (`graphengeschichten.js`): *Gefäße füllen* – Füllgraph vorhersagen, dann füllen (Wasser steigt, Graph wächst mit); 6 Gefäßformen.
   *Welcher Graph?* – Geschichte → einer von drei Graphen (Rad mit Ampel, Bäcker, Ballon, Akku, Badewanne, Zug).
   *Erzähl’s!* – Graph mit Abschnitten A, B, C beschreiben (steigt schnell … fällt schnell, geprüft), dann eigene Geschichte schreiben; Beispielgeschichte auf Wunsch.

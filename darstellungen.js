@@ -3,7 +3,8 @@
    „Erkunden“      – Situation, Formel, Tabelle und Graph hängen zusammen. Regler für q / k / m, b und für x.
                      Tippen in der Tabelle oder Ziehen im Graphen bewegt dieselbe Stelle überall mit.
    „Zuordnen“      – Zu einer Situation passende Formel, Tabelle und Graph finden (je drei Karten).
-   „Tabellenkalkulation“ – Kleines Rechenblatt: in B2 eine Formel wie =1,5*A2+3 eintragen, nach unten ausfüllen,
+   „Tabellenkalkulation“ – Kleines Rechenblatt: in jede Zelle von B2 bis B9 eine Formel wie =1,5*A2+3 eintragen
+                     (Zeile für Zeile; „Nächste Zelle“ bzw. Enter trägt ein und springt eine Zelle tiefer),
                      Diagramm erscheint. Geprüft wird, ob die Werte zur Aufgabe passen. */
 
 import { geruest, wahl, mischen, ESC, antwortHtml } from './geruest.js';
@@ -67,8 +68,6 @@ function rechne(formel, zeile, werteA) {
   try { const v = Function(`return (${js});`)(); return isFinite(v) ? { wert: v } : { fehler: 'Das Ergebnis ist keine Zahl (Teilen durch 0?).' }; }
   catch { return { fehler: 'Die Formel ist unvollständig.' }; }
 }
-/* „Nach unten ausfüllen“: relative Bezüge wandern mit (A2 → A3 …) */
-const verschiebe = (formel, d) => formel.replace(/([aA])(\d+)/g, (_, a, n) => `${a.toUpperCase()}${Number(n) + d}`);
 
 export function starteDarstellungen(root) {
   stile();
@@ -78,7 +77,7 @@ export function starteDarstellungen(root) {
 
   const g = geruest(root, {
     etikett: 'Zuordnungen', titel: '',
-    reiter: [{ id: 'erkunden', titel: 'Erkunden', unter: 'Tabelle · Graph · Formel' }, { id: 'zuordnen', titel: 'Zuordnen', unter: 'Was gehört zusammen?' }, { id: 'blatt', titel: 'Tabellenkalkulation', unter: 'Formel nach unten ziehen' }],
+    reiter: [{ id: 'erkunden', titel: 'Erkunden', unter: 'Tabelle · Graph · Formel' }, { id: 'zuordnen', titel: 'Zuordnen', unter: 'Was gehört zusammen?' }, { id: 'blatt', titel: 'Tabellenkalkulation', unter: 'Formeln Zeile für Zeile' }],
     knoepfe: `<button type="button" class="kn-gross kn-tipp" data-dw="tipp"><span aria-hidden="true">?</span> Tipp</button>
       <button type="button" class="kn-gross kn-leise" data-dw="neu">＋ Neue Aufgabe</button>`,
   });
@@ -194,28 +193,35 @@ export function starteDarstellungen(root) {
     return `<h2 class="bereich-titel">Wie eine Tabellenkalkulation</h2>
       <p>Ausgewählte Zelle: <b>${aktiv}</b></p>
       <div class="zw-zeile"><span class="fx">fx</span><input id="dw-fx" value="${ESC(bl.eingabe || inhalt)}" ${spalte === 'A' ? 'disabled' : ''} aria-label="Formel" autocomplete="off" spellcheck="false"></div>
-      <div class="gs-pruef"><button type="button" class="kn-gross" data-dw="eintragen" ${spalte === 'A' ? 'disabled' : ''}>⏎ Eintragen</button>
-        <button type="button" class="kn-gross" data-dw="runter" ${B[2] ? '' : 'disabled'}>⬇ B2 nach unten ausfüllen</button></div>
+      <div class="gs-pruef"><button type="button" class="kn-gross" data-dw="eintragen" ${spalte === 'A' ? 'disabled' : ''}>✓ Eintragen</button>
+        ${spalte === 'B' && z < 9 ? `<button type="button" class="kn-gross" data-dw="weiter">⬇ Nächste Zelle (B${z + 1})</button>` : ''}</div>
       ${bl.fehler ? `<p class="tb-antwort schlecht">${ESC(bl.fehler)}</p>` : ''}
-      <p class="leise">So geht's: Tippe in Spalte B auf B2. Schreibe eine Formel, die mit dem Wert in A2 rechnet, z. B. <b>=3*A2</b>. Dann „nach unten ausfüllen“ – aus A2 wird in jeder Zeile automatisch A3, A4 …</p>
-      <div class="gs-pruef"><button type="button" class="kn-gross kn-haupt" data-dw="blattpruef" ${B[9] ? '' : 'disabled'}>✓ Spalte B prüfen</button></div>${antwortHtml(bewertung)}`;
+      <p class="leise">So geht's: Schreibe in B2 eine Formel, die mit dem Wert in A2 rechnet, z. B. <b>=3*A2</b>. Mit „Nächste Zelle“ (oder Enter) springst du nach B3 – dort rechnet die Formel mit A3 (<b>=3*A3</b>), und so weiter bis B9.</p>
+      <div class="gs-pruef"><button type="button" class="kn-gross kn-haupt" data-dw="blattpruef" ${[2, 3, 4, 5, 6, 7, 8, 9].every(r => B[r]) ? '' : 'disabled'}>✓ Spalte B prüfen</button></div>${antwortHtml(bewertung)}`;
   }
-  function blattEintragen() {
+  /* trägt die Eingabe ein; gibt true zurück, wenn kein Fehler aufgetreten ist */
+  function blattEintragen(neuZeichnen = true) {
     const z = Number(bl.aktiv.slice(1)), v = (root.querySelector('#dw-fx')?.value ?? '').trim();
     bl.eingabe = ''; bl.fehler = null;
-    if (v === '') { delete bl.B[z]; zeichne(); return; }
+    if (v === '') { delete bl.B[z]; if (neuZeichnen) zeichne(); return true; }
     const f = v.startsWith('=') ? v : (lies(v) !== null ? `=${v}` : v);
     const r = rechne(f, z, bl.A);
     if (r.fehler) { bl.fehler = r.fehler; bl.eingabe = v; }
     bl.B[z] = f;
-    zeichne();
+    if (neuZeichnen) zeichne();
+    return !r.fehler;
   }
-  function blattRunter() {
-    const f = bl.B[2]; if (!f) return;
-    for (let z = 3; z <= 9; z++) bl.B[z] = verschiebe(f, z - 2);
-    g.sprich(`Ausgefüllt: In B3 steht jetzt ${ESC(bl.B[3])}, in B9 ${ESC(bl.B[9])}. Der Bezug auf Spalte A wandert mit.`);
+  /* Eintragen und eine Zelle tiefer springen (wie Enter in einer Tabellenkalkulation) */
+  function blattWeiter() {
+    const z = Number(bl.aktiv.slice(1));
+    if (!blattEintragen(false)) { zeichne(); fokus(); return; }
+    if (z < 9) bl.aktiv = `B${z + 1}`;
+    else { const leer = [2, 3, 4, 5, 6, 7, 8, 9].find(r => !bl.B[r]); if (leer) bl.aktiv = `B${leer}`; }
     zeichne();
+    if (z < 9 || bl.aktiv !== 'B9') fokus();
+    else if ([2, 3, 4, 5, 6, 7, 8, 9].every(r => bl.B[r])) g.sprich('Spalte B ist voll. Jetzt kannst du prüfen.');
   }
+  const fokus = () => root.querySelector('#dw-fx:not([disabled])')?.focus({ preventScroll: true });
   function blattPruefen() {
     let alle = true;
     for (let z = 2; z <= 9; z++) { const r = rechne(bl.B[z] ?? '', z, bl.A); if (r.fehler || !gleich(r.wert, bl.a.f(bl.A[z]))) alle = false; }
@@ -242,7 +248,7 @@ export function starteDarstellungen(root) {
     g.sprich({
       erkunden: 'Bewege die Regler. Beobachte, was sich in Tabelle, Graph und Formel gleichzeitig ändert.',
       zuordnen: 'Eine Situation – drei Darstellungen. Finde jeweils die passende Karte.',
-      blatt: 'Eine Formel für die ganze Spalte: Schreibe sie in B2 und fülle nach unten aus.',
+      blatt: 'Berechne Spalte B mit Formeln: Beginne in B2 und gehe Zelle für Zelle nach unten.',
     }[modus]);
   }
 
@@ -263,7 +269,7 @@ export function starteDarstellungen(root) {
     if (e.target.matches('[data-xr]')) { er.x = Number(e.target.value); e.target.nextElementSibling.value = zt(er.x); g.links.innerHTML = erLinks(); g.rechts.querySelectorAll('.zw-formel')[1].innerHTML = `${T().formel(er.p, `<span class="var">${zt(er.x)}</span>`)} = <b>${zt(T().f(er.p)(er.x))}</b>`; }
     if (e.target.id === 'dw-fx') bl.eingabe = e.target.value;
   });
-  root.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.id === 'dw-fx') { e.preventDefault(); blattEintragen(); } });
+  root.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.id === 'dw-fx') { e.preventDefault(); blattWeiter(); } });
   root.addEventListener('click', e => {
     const rt = e.target.closest('[data-reiter]');
     if (rt) { modus = rt.dataset.reiter; neu(); zeichne(); start(); return; }
@@ -282,12 +288,12 @@ export function starteDarstellungen(root) {
     if (a === 'pruef') { er.pruef = !er.pruef; zeichne(); if (er.pruef) g.sprich(er.typ === 'prop' ? 'Bei proportionalen Zuordnungen ist y : x immer gleich – das ist q.' : er.typ === 'anti' ? 'Bei antiproportionalen Zuordnungen ist x · y immer gleich – das ist k.' : 'Hier ist y : x nicht gleich – wegen der Grundgebühr ist die Zuordnung nicht proportional.'); }
     if (a === 'zopruef') zoPruefen();
     if (a === 'eintragen') blattEintragen();
-    if (a === 'runter') blattRunter();
+    if (a === 'weiter') blattWeiter();
     if (a === 'blattpruef') blattPruefen();
     if (a === 'tipp') g.sprich({
       erkunden: er.typ === 'prop' ? 'Proportional: Der Graph ist eine Gerade durch (0 | 0). q ist der y-Wert bei x = 1.' : er.typ === 'anti' ? 'Antiproportional: Verdoppelst du x, halbiert sich y. Der Graph berührt die Achsen nie.' : 'Mit Grundgebühr: Der Graph ist eine Gerade, beginnt aber nicht bei 0, sondern bei der Grundgebühr.',
       zuordnen: 'Setze x = 1 und x = 2 in jede Formel ein. Welche Tabelle hat diese Werte? Wo beginnt der Graph?',
-      blatt: `Schreibe in B2 zum Beispiel =Zahl*A2 oder =Zahl*A2+Zahl. Bei dieser Aufgabe: ${ESC(bl.a.text.split('.')[0])}.`,
+      blatt: `Schreibe in B2 zum Beispiel =Zahl*A2 oder =Zahl*A2+Zahl. In B3 rechnest du dann mit A3, in B4 mit A4 … Bei dieser Aufgabe: ${ESC(bl.a.text.split('.')[0])}.`,
     }[modus], 'tipp');
   });
 
