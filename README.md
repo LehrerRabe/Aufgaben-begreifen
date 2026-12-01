@@ -341,6 +341,7 @@ Neue Bausteine nutzen `geruest.js` (Kopf, Reiter, Sprechblase, Material links, A
 - `silbenhaus.js`, `wortfamilie.js`, `dassdas.js`, `textmapping.js` – Deutsch: Rechtschreibung und Lesen
 - `steigerung.js`, `pronomen.js`, `komposita.js`, `faelle.js`, `satzmelodie.js`, `rede.js`, `satzzug.js`, `vokallaenge.js`, `wortfeld.js`, `oberbegriffe.js`, `spannungsberg.js`, `argument.js` – Deutsch: Grundlegendes mit einem Bild verbinden
 - `werk.js`, `werk-prozent.js` – Mathe-Werkstatt Block A: Prozentstreifen, Komma-Rutsche, Dezimal-Mal und -Durch, Kreisdiagramm, Verhältnis-Balken
+- `werk-zahlen.js` – Mathe-Werkstatt Block B: Mittelwert ausgleichen, ggT/kgV mit Stabzügen, Quersummen-Trick, Bis zur Million, Zahlengerade mit Spiegel, Algebra-Kacheln
 - `menue.js`, `bilder.js`, `hintergrund.js`, `logo.js` – Menü, Kachelbilder, Hintergründe, Icon
 - `manifest.webmanifest`, `icon*.png`, `icon.svg` – für den Home-Bildschirm
 

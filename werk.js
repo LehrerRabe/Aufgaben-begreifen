@@ -82,3 +82,9 @@ export function anstossen(el, klasse) { if (!el) return; el.classList.remove(kla
 
 /** Objekt leeren, ohne die Referenz zu ändern (merke() schreibt weiter hinein). */
 export function leeren(o) { for (const k of Object.keys(o)) delete o[k]; return o; }
+
+/** Häufige Knöpfe und Rückmeldung */
+export const pruefKn = (was = 'pruefen', text = '✓ Prüfen') => `<div class="gs-pruef"><button type="button" class="kn-gross kn-haupt" data-a="${was}">${text}</button></div>`;
+export const kopfKn = `<button type="button" class="kn-gross kn-tipp" data-a="tipp"><span aria-hidden="true">?</span> Tipp</button><button type="button" class="kn-gross kn-leise" data-a="neu">＋ Neue Aufgabe</button>`;
+export const meld = m => (m ? `<p class="tb-antwort ${m.ok ? 'gut' : 'schlecht'}">${m.text}</p>` : '');
+export const fokus = root => setTimeout(() => root.querySelector('.wk-ein:not([disabled])')?.focus({ preventScroll: true }), 30);

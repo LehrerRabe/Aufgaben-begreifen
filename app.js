@@ -100,9 +100,11 @@ import { starteBruchMal } from './bruchmal.js';
 import { starteBruchDurch } from './bruchdurch.js';
 
 import { startePozentstreifen, starteKreisdiagramm, starteKommaRutsche, starteDezimalMal, starteDezimalDurch, starteVerhaeltnis } from './werk-prozent.js';
+import { starteMittelwert, starteStabzuege, starteQuersumme, starteMillion, starteSpiegelgerade, starteAlgebraKacheln } from './werk-zahlen.js';
 
 /** Bausteine, die ohne Aufgabenwahl direkt starten. */
 const DIREKT = {
+  mittelwert: starteMittelwert, stabzuege: starteStabzuege, quersumme: starteQuersumme, million: starteMillion, spiegelgerade: starteSpiegelgerade, algebrakacheln: starteAlgebraKacheln,
   prozentstreifen: startePozentstreifen, kreisdiagramm: starteKreisdiagramm, kommarutsche: starteKommaRutsche, dezimalmal: starteDezimalMal, dezimaldurch: starteDezimalDurch, verhaeltnis: starteVerhaeltnis,
   bruchplus: starteBruchAddition, bruchminus: starteBruchSubtraktion, bruchmal: starteBruchMal, bruchdurch: starteBruchDurch,
   sieb: starteSieb, gesetze: starteGesetze, potenzen: startePotenzen,

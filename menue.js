@@ -49,6 +49,7 @@ export const MENUE = {
             { id: 'stellenwerttafel', titel: 'Stellenwerttafel', text: 'Legen, lesen, bündeln, umrechnen', bild: 'stellentafel', farbe: '#2f6fe4', modul: 'stellenwerttafel' },
             { id: 'einheitentafel', titel: 'Größen in der Tafel', text: 'Umrechnen mit der Einheitentafel', bild: 'einheitentafel', farbe: '#8a4bd6', modul: 'einheitentafel' },
             { id: 'schrittstrahl', titel: 'Zahlenstrahl: Schritte', text: 'Springen, Lücken, eintragen', bild: 'schrittstrahl', farbe: '#f07d2a', modul: 'schrittstrahl' },
+            { id: 'million', titel: "Bis zur Million", text: "Würfel, Stange, Platte – immer × 10", bild: 'million', farbe: '#5a46f0', modul: 'million' },
           ],
         },
         {
@@ -65,6 +66,7 @@ export const MENUE = {
             { id: 'schaetzen', titel: 'Größen schätzen', text: 'Mit Stützpunkten und Balkenwaage', bild: 'schaetzen', farbe: '#d6336c', modul: 'schaetzen' },
             { id: 'uhr', titel: 'Uhr und Zeitspannen', text: 'Uhr stellen, lesen, Zeit berechnen', bild: 'uhr', farbe: '#13a39b', modul: 'uhr' },
             { id: 'diagramm', titel: 'Daten darstellen', text: 'Strichliste und Säulendiagramm', bild: 'diagramm', farbe: '#f07d2a', modul: 'diagramm' },
+            { id: 'mittelwert', titel: "Mittelwert und Zentralwert", text: "Türme ausgleichen, ordnen, Ausreißer", bild: 'mittelwert', farbe: '#2f6fe4', modul: 'mittelwert' },
           ],
         },
         {
@@ -92,6 +94,8 @@ export const MENUE = {
             { id: 'primbaum', titel: 'Primfaktor-Baum', text: 'Zahlen in Primzahlen zerlegen', bild: 'primbaum', farbe: '#e0457b', modul: 'primbaum' },
             { id: 'gesetze', titel: 'Rechengesetze', text: 'Vertauschen, zerlegen, zusammenfassen', bild: 'gesetze', farbe: '#16a974', modul: 'gesetze' },
             { id: 'potenzen', titel: 'Quadrat- und Kubikzahlen', text: 'Perlenketten falten und stapeln', bild: 'potenzen', farbe: '#f29a12', modul: 'potenzen' },
+            { id: 'stabzuege', titel: "ggT und kgV mit Stäben", text: "Stäbe aneinanderlegen, größter Messstab", bild: 'stabzuege', farbe: '#0e7490', modul: 'stabzuege' },
+            { id: 'quersumme', titel: "Der Quersummen-Trick", text: "10 = 9 + 1 – warum die Quersumme entscheidet", bild: 'quersumme', farbe: '#8d6e4a', modul: 'quersumme' },
           ],
         },
         {
@@ -186,6 +190,7 @@ export const MENUE = {
             { id: 'plusminus', titel: 'Plus und Minus mit Vorzeichen', text: 'Plättchen und Nullpaare, Frosch', bild: 'plusminus', farbe: '#e0262b', modul: 'plusminus' },
             { id: 'vorzeichen', titel: 'Mal und Geteilt mit Vorzeichen', text: 'Muster, Zahlenstrahl, Vorzeichen-Detektiv', bild: 'vorzeichen', farbe: '#2f6fe4', modul: 'vorzeichen' },
             { id: 'geschickt', titel: 'Geschickt rechnen', text: 'Rechengesetze nutzen: zusammenfassen, ausklammern, zerlegen', bild: 'geschickt', farbe: '#16a974', modul: 'geschickt' },
+            { id: 'spiegel', titel: "Zahlengerade mit Spiegel", text: "Gegenzahl, Betrag, Thermometer", bild: 'spiegelgerade', farbe: '#d7263d', modul: 'spiegelgerade' },
           ],
         },
         {
@@ -224,6 +229,7 @@ export const MENUE = {
           farbe: '#2f6fe4',
           kinder: [
             { id: 'muster', titel: 'Terme und Gleichungen', text: 'Wachsende Muster, Gleichungswaage', bild: 'terme', farbe: '#2f6fe4', modul: 'terme' },
+            { id: 'kacheln', titel: "Algebra-Kacheln", text: "Nullpaare entfernen, a · (x + b) als Rechteck", bild: 'algebrakacheln', farbe: '#16a974', modul: 'algebrakacheln' },
           ],
         },
         {

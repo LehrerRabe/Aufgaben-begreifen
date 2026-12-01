@@ -134,11 +134,17 @@ export const JAHRGAENGE = {
   'deutsch.schreiben.spannungsberg': { jg: [5, 6], quelle: `${KLP}: Erzählen mit Gestaltungsmitteln (Steigerung, Vorausdeutung, Pointierung)` },
   'deutsch.schreiben.argument': { jg: [5, 6, 7, 8], quelle: `${KLP}: Urteile begründen · KLP Deutsch, erste Stufe Sek I (hier Kl. 7–8): Positionen begründen` },
   'mathematik.prozent.streifen': { jg: [7], quelle: "Kl. 7 · Prozent- und Zinsrechnung: Prozentsätze, Prozentwerte, Grundwerte berechnen" },
-  'mathematik.prozent.kreis': { jg: [6, 7], quelle: "Kl. 6 · Prozente als Anteile · Kl. 7 · Prozentrechnung (Kreisdiagramm: Zuordnung nicht geprüft)" },
+  'mathematik.prozent.kreis': { jg: [6], quelle: "Kl. 6 · Daten: Säulen- und Kreisdiagramme · Brüche: Prozente" },
   'mathematik.dezimal.rutsche': { jg: [6], quelle: "Kl. 6 · Brüche in Dezimalschreibweise: Rechnen mit Dezimalzahlen (· und : mit Zehnerpotenzen)" },
   'mathematik.dezimal.mal': { jg: [6], quelle: "Kl. 6 · Brüche in Dezimalschreibweise: Dezimalzahlen multiplizieren" },
   'mathematik.dezimal.durch': { jg: [6], quelle: "Kl. 6 · Brüche in Dezimalschreibweise: Dezimalzahlen dividieren" },
   'mathematik.zuordnungen.verhaeltnis': { jg: [6, 7], quelle: "Kl. 6/7 · Anteile und Zuordnungen (Verhältnisse: Zuordnung im KLP nicht eindeutig, bitte prüfen)" },
+  'mathematik.groessen.mittelwert': { jg: [6], quelle: "Kl. 6 · Daten: Kenngrößen (arithmetisches Mittel, Median)" },
+  'mathematik.teiler.stabzuege': { jg: [5, 6], quelle: "Kl. 5/6 · Teiler und Vielfache (ggT/kgV: im KLP nicht ausdrücklich genannt, bitte prüfen)" },
+  'mathematik.teiler.quersumme': { jg: [5, 6], quelle: "Erprobungsstufe · Teilbarkeitsregeln für 2, 3, 4, 5 und 10 und daraus weitere Teilbarkeitsregeln" },
+  'mathematik.stellenwerte.million': { jg: [5], quelle: "Kl. 5 · Natürliche Zahlen: Stellenwerttafel, große Zahlen darstellen" },
+  'mathematik.rational.spiegel': { jg: [6, 7], quelle: "Kl. 6 · Zahlbereichserweiterung: ganze Zahlen · Kl. 7 · rationale Zahlen ordnen, Betrag" },
+  'mathematik.terme.kacheln': { jg: [7], quelle: "Kl. 7 · Terme: Terme zusammenfassen, ausmultiplizieren (Kacheln: Zuordnung nicht geprüft)" },
 };
 
 /** Jahrgänge einer Kachel oder (bei Ordnern) aller Kacheln darunter. */
