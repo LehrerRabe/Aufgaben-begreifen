@@ -166,6 +166,15 @@ export const JAHRGAENGE = {
   'deutsch.schreiben.kamerafahrt': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Beschreiben (Gegenstände, Bilder) in sinnvoller Reihenfolge" },
   'deutsch.lesen.saftpresse': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Texte zusammenfassen, wichtige Informationen entnehmen" },
   'deutsch.schreiben.ueberarbeiten': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Texte überarbeiten (Satzanfänge, treffende Wörter, Verknüpfungen)" },
+  'deutsch.theo.echo': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): flüssig und sinngestaltend vorlesen" },
+  'deutsch.theo.fluegel': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): flüssig und sinngestaltend vorlesen" },
+  'deutsch.theo.kopfkino': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Vorstellungen zu Texten entwickeln, Aussagen mit Textstellen belegen" },
+  'deutsch.theo.faden': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Textzusammenhänge erschließen (Verweismittel) – bitte prüfen" },
+  'deutsch.theo.domino': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Handlungszusammenhänge erschließen" },
+  'deutsch.theo.gabel': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Lesestrategien (Vermutungen bilden und überprüfen)" },
+  'deutsch.theo.nebel': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Lesestrategien (unbekannte Wörter klären)" },
+  'deutsch.theo.mobile': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Figuren und ihre Beziehungen untersuchen" },
+  'deutsch.theo.rabenrat': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Lesestrategien, über Texte sprechen (reziprokes Lesen als Methode selbst nicht genannt)" },
 };
 
 /** Jahrgänge einer Kachel oder (bei Ordnern) aller Kacheln darunter. */

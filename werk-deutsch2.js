@@ -60,7 +60,7 @@ export function starteWerkzeugkasten(root) {
 .wz-kasten .kn-gross b { font-size: 1.6rem; }
 .wz-wort { font: 800 2.6rem var(--titel); text-align: center; letter-spacing: .04em; margin: 1rem 0; }
 .wz-wort .luecke { display: inline-block; min-width: 1.6em; border-bottom: 5px solid var(--akzent); color: var(--akzent); }
-.wz-hilfe { text-align: center; font: 800 1.6rem var(--titel); color: #2a9d5c; animation: rein .4s ease-out; }
+.wz-hilfe { text-align: center; font: 800 1.6rem var(--titel); color: #2a9d5c; }
 .wz-bogen { display: flex; justify-content: center; gap: .3rem; }
 .wz-bogen span { border-bottom: 4px solid #2f63c9; border-radius: 0 0 50% 50%; padding: 0 .4rem .3rem; }`);
   let a, schritt, falschWz, m;

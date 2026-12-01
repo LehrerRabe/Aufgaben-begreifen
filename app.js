@@ -104,9 +104,11 @@ import { starteMittelwert, starteStabzuege, starteQuersumme, starteMillion, star
 import { starteWinkelsumme, starteKreuzung, starteZirkel, starteFlaechenUmbau, starteQuadernetz, starteBallonwaage, starteDrehen, starteZweiWuerfel } from './werk-geometrie.js';
 import { starteVerbMagnet, starteAnhaenger, starteScheinwerfer, starteWeichen, starteVerwandlung, starteHoerensagen } from './werk-deutsch.js';
 import { starteWerkzeugkasten, starteSchatzkiste, starteFugen, starteKamera, starteKamerafahrt, startePresse, starteUeberarbeiten } from './werk-deutsch2.js';
+import { starteEchoFlug, starteFluegel, starteKopfkino, startePronomenFaden, starteDomino, starteWeggabelung, starteNebel, starteMobile, starteRabenrat } from './werk-theo.js';
 
 /** Bausteine, die ohne Aufgabenwahl direkt starten. */
 const DIREKT = {
+  theoecho: starteEchoFlug, theofluegel: starteFluegel, theokopfkino: starteKopfkino, theofaden: startePronomenFaden, theodomino: starteDomino, theogabel: starteWeggabelung, theonebel: starteNebel, theomobile: starteMobile, theorabenrat: starteRabenrat,
   werkzeugkasten: starteWerkzeugkasten, schatzkiste: starteSchatzkiste, fugen: starteFugen, erzaehlkamera: starteKamera, kamerafahrt: starteKamerafahrt, saftpresse: startePresse, ueberarbeiten: starteUeberarbeiten,
   verbmagnet: starteVerbMagnet, anhaenger: starteAnhaenger, scheinwerfer: starteScheinwerfer, weichen: starteWeichen, verwandlung: starteVerwandlung, hoerensagen: starteHoerensagen,
   winkelsumme: starteWinkelsumme, kreuzung: starteKreuzung, zirkel: starteZirkel, flaechenumbau: starteFlaechenUmbau, quadernetz: starteQuadernetz, ballonwaage: starteBallonwaage, drehen: starteDrehen, zweiwuerfel: starteZweiWuerfel,
