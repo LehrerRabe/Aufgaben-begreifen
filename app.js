@@ -102,9 +102,11 @@ import { starteBruchDurch } from './bruchdurch.js';
 import { startePozentstreifen, starteKreisdiagramm, starteKommaRutsche, starteDezimalMal, starteDezimalDurch, starteVerhaeltnis } from './werk-prozent.js';
 import { starteMittelwert, starteStabzuege, starteQuersumme, starteMillion, starteSpiegelgerade, starteAlgebraKacheln } from './werk-zahlen.js';
 import { starteWinkelsumme, starteKreuzung, starteZirkel, starteFlaechenUmbau, starteQuadernetz, starteBallonwaage, starteDrehen, starteZweiWuerfel } from './werk-geometrie.js';
+import { starteVerbMagnet, starteAnhaenger, starteScheinwerfer, starteWeichen, starteVerwandlung, starteHoerensagen } from './werk-deutsch.js';
 
 /** Bausteine, die ohne Aufgabenwahl direkt starten. */
 const DIREKT = {
+  verbmagnet: starteVerbMagnet, anhaenger: starteAnhaenger, scheinwerfer: starteScheinwerfer, weichen: starteWeichen, verwandlung: starteVerwandlung, hoerensagen: starteHoerensagen,
   winkelsumme: starteWinkelsumme, kreuzung: starteKreuzung, zirkel: starteZirkel, flaechenumbau: starteFlaechenUmbau, quadernetz: starteQuadernetz, ballonwaage: starteBallonwaage, drehen: starteDrehen, zweiwuerfel: starteZweiWuerfel,
   mittelwert: starteMittelwert, stabzuege: starteStabzuege, quersumme: starteQuersumme, million: starteMillion, spiegelgerade: starteSpiegelgerade, algebrakacheln: starteAlgebraKacheln,
   prozentstreifen: startePozentstreifen, kreisdiagramm: starteKreisdiagramm, kommarutsche: starteKommaRutsche, dezimalmal: starteDezimalMal, dezimaldurch: starteDezimalDurch, verhaeltnis: starteVerhaeltnis,

@@ -271,6 +271,8 @@ export const MENUE = {
             { id: 'zeitformen', titel: 'Zeitformen', text: 'Sätze auf den Zeitstrahl legen', bild: 'zeitstrahl', farbe: '#c2410c', modul: 'zeitstrahl' },
             { id: 'steigerung', titel: 'Adjektive steigern', text: 'Die Siegertreppe', bild: 'steigerung', farbe: '#2f63c9', modul: 'steigerung' },
             { id: 'pronomen', titel: 'Pronomen', text: 'Wer steckt hinter der Maske?', bild: 'pronomen', farbe: '#13a3a8', modul: 'pronomen' },
+            { id: 'passiv', titel: "Aktiv und Passiv", text: "Der Scheinwerfer: Täter oder Handlung?", bild: 'scheinwerfer', farbe: '#1d2333', modul: 'scheinwerfer' },
+            { id: 'hoerensagen', titel: "Die Hörensagen-Brille", text: "Indirekte Rede mit Konjunktiv I", bild: 'hoerensagen', farbe: '#7a3cc2', modul: 'hoerensagen' },
           ],
         },
         {
@@ -285,6 +287,9 @@ export const MENUE = {
             { id: 'felder', titel: 'Das Feldermodell', text: 'Verbklammer, Nebensatz, Komma', bild: 'felder', farbe: '#f07d2a', modul: 'felder' },
             { id: 'komposita', titel: 'Nomen-Puzzle', text: 'Zusammengesetzte Nomen', bild: 'komposita', farbe: '#e8a317', modul: 'komposita' },
             { id: 'faelle', titel: 'Die vier Fälle', text: 'Vier Türen, vier Fragen', bild: 'faelle', farbe: '#8e44c9', modul: 'faelle' },
+            { id: 'magnet', titel: "Das Verb als Magnet", text: "Wie viele Ergänzungen braucht ein Verb?", bild: 'verbmagnet', farbe: '#d7263d', modul: 'verbmagnet' },
+            { id: 'anhaenger', titel: "Attribute als Anhänger", text: "Lok und Anhänger fahren zusammen", bild: 'anhaenger', farbe: '#1f5fd1', modul: 'anhaenger' },
+            { id: 'weichen', titel: "Verknüpfungs-Weichen", text: "weil, obwohl, deshalb – wohin wandert das Verb?", bild: 'weichen', farbe: '#6b7280', modul: 'weichen' },
           ],
         },
         {
@@ -310,6 +315,7 @@ export const MENUE = {
             { id: 'ableiten', titel: 'Ableiten und Verlängern', text: 'ä oder e? d oder t?', bild: 'wortfamilie', farbe: '#2fae58', modul: 'wortfamilie' },
             { id: 'dassdas', titel: 'das oder dass?', text: 'Die Ersatzprobe', bild: 'dassdas', farbe: '#7a3cc2', modul: 'dassdas' },
             { id: 'vokallaenge', titel: 'Lang oder kurz?', text: 'Das Gummiband: ie/i, ß/ss', bild: 'vokallaenge', farbe: '#e0457b', modul: 'vokallaenge' },
+            { id: 'verwandlung', titel: "Die Verwandlungsmaschine", text: "Wann wird ein Wort zum Nomen? Mit Fehlalarmen", bild: 'verwandlung', farbe: '#5a46f0', modul: 'verwandlung' },
           ],
         },
         {

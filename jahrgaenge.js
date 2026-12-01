@@ -153,6 +153,12 @@ export const JAHRGAENGE = {
   'mathematik.terme.ballonwaage': { jg: [7], quelle: "Kl. 7 · Terme und Gleichungen: lineare Gleichungen lösen (Äquivalenzumformungen)" },
   'mathematik.symmetrie.drehen': { jg: [6], quelle: "Kl. 6 · Muster und Figuren: Verschiebungen, Drehungen, Punkt- und Achsenspiegelungen" },
   'mathematik.zufall.zweiwuerfel': { jg: [7, 8], quelle: "Kl. 7/8 · Wahrscheinlichkeit: Laplace-Experimente, mehrstufige Zufallsexperimente – Zuordnung bitte prüfen" },
+  'deutsch.satzbau.magnet': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Satzglieder, Subjekt und Objekte (Begriff „Valenz“ nicht genannt – bitte prüfen)" },
+  'deutsch.satzbau.anhaenger': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Satzglieder und Attribute, Umstellprobe – bitte prüfen" },
+  'deutsch.wortarten.passiv': { jg: [7, 8], quelle: "KLP Deutsch, Kl. 7–8: Aktiv und Passiv – Zuordnung bitte prüfen" },
+  'deutsch.satzbau.weichen': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Haupt- und Nebensatz, Konjunktionen, Kommasetzung" },
+  'deutsch.rechtschreibung.verwandlung': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Groß- und Kleinschreibung, Nominalisierung" },
+  'deutsch.wortarten.hoerensagen': { jg: [7, 8], quelle: "KLP Deutsch, Kl. 7–8: indirekte Rede, Konjunktiv I – Zuordnung bitte prüfen" },
 };
 
 /** Jahrgänge einer Kachel oder (bei Ordnern) aller Kacheln darunter. */
