@@ -716,6 +716,12 @@ const ZEICHNUNGEN = {
       <path d="M0 170 17 210 34 170Z" fill="#f4c59a" stroke="#fff" stroke-width="3"/>
       <path d="M11 196 17 210 23 196Z" fill="#333"/>
     </g>`,
+  'prozent-streifen': () => `<rect x="60" y="110" width="480" height="80" fill="none" stroke="#fff" stroke-width="6"/>` + [0,1,2,3,4].map(i => `<rect x="${60+i*96}" y="110" width="96" height="80" fill="${i<2?'#fff':'none'}" opacity="${i<2?.85:1}" stroke="#fff" stroke-width="4"/>`).join('') + zeichen(60, 85, '0 %', 30) + zeichen(540, 85, '100 %', 30) + zeichen(252, 85, '40 %', 30) + zeichen(300, 250, '40 % von 200 € = 80 €', 34),
+  'prozent-kreis': () => `<rect x="40" y="130" width="110" height="40" fill="#ffd34d"/><rect x="150" y="130" width="80" height="40" fill="#fff"/><rect x="230" y="130" width="50" height="40" fill="#9ad1ff"/>` + zeichen(330, 165, '→', 70) + `<circle cx="470" cy="150" r="95" fill="#fff"/><path d="M470 150 L470 55 A95 95 0 0 1 560 180Z" fill="#ffd34d"/><path d="M470 150 L560 180 A95 95 0 0 1 400 215Z" fill="#9ad1ff"/>`,
+  'komma-rutsche': () => ['H','Z','E','z','h'].map((s,i)=>zeichen(130+i*85, 90, s, 40)).join('') + [1,2,5].map((d,i)=>`<rect x="${180+i*85}" y="125" width="70" height="80" rx="10" fill="#fff"/>` + zeichen(215+i*85, 188, String(d), 60, '#7a3cc2')).join('') + zeichen(342, 205, ',', 90, '#ffd34d') + zeichen(300, 270, '◀ · 10', 36),
+  'dezimal-mal': () => Array.from({length:100},(_, i)=>{const r=Math.floor(i/10), c=i%10; return `<rect x="${200+c*20}" y="50+${r*20}" width="20" height="20" fill="${c<3&&r<4?'#ffd34d':c<3||r<4?'rgba(255,255,255,.6)':'none'}" stroke="#fff" stroke-width="1.5"/>`.replace('50+'+r*20, String(50+r*20));}).join('') + zeichen(300, 285, '0,3 · 0,4 = 0,12', 32),
+  'dezimal-durch': () => `<line x1="60" y1="190" x2="540" y2="190" stroke="#fff" stroke-width="6"/>` + [0,1,2,3,4,5].map(i=>`<rect x="${62+i*80}" y="140" width="76" height="34" rx="6" fill="#fff" opacity="${i%2?.7:.95}"/>`).join('') + zeichen(300, 105, '3 : 0,5 = 6', 48) + zeichen(300, 260, '30 : 5 = 6', 36),
+  'verhaeltnis': () => [0,1].map(i=>`<rect x="${150+i*82}" y="70" width="76" height="60" rx="8" fill="#fff"/>`).join('') + [0,1,2].map(i=>`<rect x="${150+i*82}" y="150" width="76" height="60" rx="8" fill="#ffd34d"/>`).join('') + zeichen(90, 115, 'A', 44) + zeichen(90, 195, 'B', 44) + zeichen(300, 270, '2 : 3', 44),
 };
 
 /** Kopfband einer Kachel. */

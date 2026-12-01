@@ -171,6 +171,9 @@ export const MENUE = {
             { id: 'runden', titel: 'Runden', text: 'Mit der Lupe und im Sachkontext', bild: 'runden', farbe: '#e0457b', modul: 'runden' },
             { id: 'plausibel', titel: 'Passt das? Größen und Einheiten', text: 'Einheit wählen, Fehler finden, Stützpunkte', bild: 'plausibel', farbe: '#16a974', modul: 'plausibel' },
             { id: 'periode', titel: 'Periodisch per Division', text: 'Reste beobachten: ⅓ = 0,333…', bild: 'periode', farbe: '#2f6fe4', modul: 'periode' },
+            { id: 'rutsche', titel: "Die Komma-Rutsche", text: "· 10 und : 10 – die Ziffern rutschen, das Komma bleibt", bild: 'komma-rutsche', farbe: '#7a3cc2', modul: 'kommarutsche' },
+            { id: 'mal', titel: "Mal im Hunderterfeld", text: "0,3 · 0,4 – Zehntel von Zehnteln", bild: 'dezimal-mal', farbe: '#16a974', modul: 'dezimalmal' },
+            { id: 'durch', titel: "Teilen durch Dezimalzahlen", text: "Wie oft passt der Stab? Dann gleichsinnig", bild: 'dezimal-durch', farbe: '#c2410c', modul: 'dezimaldurch' },
           ],
         },
         {
@@ -194,6 +197,8 @@ export const MENUE = {
           kinder: [
             { id: 'dreieck', titel: 'Prozent-Dreieck', text: 'W, G oder p % – abdecken, einsetzen, rechnen', bild: 'prozent-dreieck', farbe: '#0e9f6e', modul: 'prozent' },
             { id: 'dreiformen', titel: 'Bruch, Dezimalzahl, Prozent', text: 'Ein Bild – drei Schreibweisen', bild: 'dreiformen', farbe: '#0e7490', modul: 'dreiformen' },
+            { id: 'streifen', titel: "Der Prozentstreifen", text: "Streifen teilen, 1 Teil, färben – W, G oder p", bild: 'prozent-streifen', farbe: '#0e9f6e', modul: 'prozentstreifen' },
+            { id: 'kreis', titel: "Vom Streifen zum Kreis", text: "Prozentstreifen zum Kreisdiagramm biegen", bild: 'prozent-kreis', farbe: '#2f6fe4', modul: 'kreisdiagramm' },
           ],
         },
         {
@@ -208,6 +213,7 @@ export const MENUE = {
             { id: 'graphen', titel: 'Graphen-Geschichten', text: 'Gefäße füllen, Graph und Geschichte', bild: 'graphen', farbe: '#2f6fe4', modul: 'graphen' },
             { id: 'doppelskala', titel: 'Proportional rechnen', text: 'Doppelskala, Dreisatz, proportional?', bild: 'zuordnung', farbe: '#0e7490', modul: 'zuordnung' },
             { id: 'antiprop', titel: 'Antiproportional begreifen', text: 'Perlenrechteck, Dreisatz, Typ erkennen', bild: 'antiprop', farbe: '#c2410c', modul: 'antiprop' },
+            { id: 'verhaeltnis', titel: "Verhältnis-Balken", text: "2 : 3 als gleich große Kästchen", bild: 'verhaeltnis', farbe: '#a64ad6', modul: 'verhaeltnis' },
           ],
         },
         {

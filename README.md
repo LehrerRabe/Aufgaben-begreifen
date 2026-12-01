@@ -340,6 +340,7 @@ Neue Bausteine nutzen `geruest.js` (Kopf, Reiter, Sprechblase, Material links, A
 - `wortsymbole.js`, `wortarten.js`, `nomenprobe.js`, `satzglieder.js`, `wortbausteine.js`, `felder.js`, `zeitstrahl.js` – Deutsch: Wortarten und Sätze
 - `silbenhaus.js`, `wortfamilie.js`, `dassdas.js`, `textmapping.js` – Deutsch: Rechtschreibung und Lesen
 - `steigerung.js`, `pronomen.js`, `komposita.js`, `faelle.js`, `satzmelodie.js`, `rede.js`, `satzzug.js`, `vokallaenge.js`, `wortfeld.js`, `oberbegriffe.js`, `spannungsberg.js`, `argument.js` – Deutsch: Grundlegendes mit einem Bild verbinden
+- `werk.js`, `werk-prozent.js` – Mathe-Werkstatt Block A: Prozentstreifen, Komma-Rutsche, Dezimal-Mal und -Durch, Kreisdiagramm, Verhältnis-Balken
 - `menue.js`, `bilder.js`, `hintergrund.js`, `logo.js` – Menü, Kachelbilder, Hintergründe, Icon
 - `manifest.webmanifest`, `icon*.png`, `icon.svg` – für den Home-Bildschirm
 

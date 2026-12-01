@@ -99,9 +99,11 @@ import { starteBruchAddition, starteBruchSubtraktion } from './bruchplus.js';
 import { starteBruchMal } from './bruchmal.js';
 import { starteBruchDurch } from './bruchdurch.js';
 
+import { startePozentstreifen, starteKreisdiagramm, starteKommaRutsche, starteDezimalMal, starteDezimalDurch, starteVerhaeltnis } from './werk-prozent.js';
 
 /** Bausteine, die ohne Aufgabenwahl direkt starten. */
 const DIREKT = {
+  prozentstreifen: startePozentstreifen, kreisdiagramm: starteKreisdiagramm, kommarutsche: starteKommaRutsche, dezimalmal: starteDezimalMal, dezimaldurch: starteDezimalDurch, verhaeltnis: starteVerhaeltnis,
   bruchplus: starteBruchAddition, bruchminus: starteBruchSubtraktion, bruchmal: starteBruchMal, bruchdurch: starteBruchDurch,
   sieb: starteSieb, gesetze: starteGesetze, potenzen: startePotenzen,
   spiegel: starteSpiegel, vierecke: starteVierecke, koordinaten: starteKoordinaten,
