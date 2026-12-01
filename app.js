@@ -82,6 +82,7 @@ import { starteWortfamilie } from './wortfamilie.js';
 import { starteZeitstrahl } from './zeitstrahl.js';
 import { starteDassDas } from './dassdas.js';
 import { starteTextmapping } from './textmapping.js';
+import { starteTheoBuch, starteTheoFluss, starteTheoDetektiv, starteTheoPfad, starteTheoFiguren } from './theo.js';
 import { starteSatzzug } from './satzzug.js';
 import { starteRede } from './rede.js';
 import { starteKomposita } from './komposita.js';
@@ -104,7 +105,7 @@ const DIREKT = {
   bruchplus: starteBruchAddition, bruchminus: starteBruchSubtraktion, bruchmal: starteBruchMal, bruchdurch: starteBruchDurch,
   sieb: starteSieb, gesetze: starteGesetze, potenzen: startePotenzen,
   spiegel: starteSpiegel, vierecke: starteVierecke, koordinaten: starteKoordinaten,
-  bruchkreise: starteBruchkreise, bruchstreifen: starteBruchstreifen, anteile: starteAnteile, anteilwelcher: starteAnteilWelcher, anteilvom: starteAnteilVom, erweitern: starteErweitern, kuerzen: starteKuerzen, prozent: starteProzent, dezimal: starteDezimal, dreiformen: starteDreiformen, runden: starteRunden, bruchdezimal: starteBruchDezimal, periode: startePeriode, plausibel: startePlausibel, plusminus: startePlusMinus, zuordnung: starteZuordnung, darstellungen: starteDarstellungen, antiprop: starteAntiprop, graphen: starteGraphenGeschichten, variablen: starteVariablen, terme: starteTerme, zufall: starteZufall, winkel: starteWinkel, felder: starteFelder, silbenhaus: starteSilbenhaus, wortfamilie: starteWortfamilie, zeitstrahl: starteZeitstrahl, dassdas: starteDassDas, textmapping: starteTextmapping, teilberechnen: starteTeilBerechnen, ganzesberechnen: starteGanzesBerechnen, bruchquotient: starteBruchQuotient, bruchstrahl: starteBruchStrahl, prozentbruch: starteProzentBruch, vorzeichen: starteVorzeichen, geschickt: starteGeschickt,
+  bruchkreise: starteBruchkreise, bruchstreifen: starteBruchstreifen, anteile: starteAnteile, anteilwelcher: starteAnteilWelcher, anteilvom: starteAnteilVom, erweitern: starteErweitern, kuerzen: starteKuerzen, prozent: starteProzent, dezimal: starteDezimal, dreiformen: starteDreiformen, runden: starteRunden, bruchdezimal: starteBruchDezimal, periode: startePeriode, plausibel: startePlausibel, plusminus: startePlusMinus, zuordnung: starteZuordnung, darstellungen: starteDarstellungen, antiprop: starteAntiprop, graphen: starteGraphenGeschichten, variablen: starteVariablen, terme: starteTerme, zufall: starteZufall, winkel: starteWinkel, felder: starteFelder, silbenhaus: starteSilbenhaus, wortfamilie: starteWortfamilie, zeitstrahl: starteZeitstrahl, dassdas: starteDassDas, textmapping: starteTextmapping, theobuch: starteTheoBuch, theofluss: starteTheoFluss, theodetektiv: starteTheoDetektiv, theopfad: starteTheoPfad, theofiguren: starteTheoFiguren, teilberechnen: starteTeilBerechnen, ganzesberechnen: starteGanzesBerechnen, bruchquotient: starteBruchQuotient, bruchstrahl: starteBruchStrahl, prozentbruch: starteProzentBruch, vorzeichen: starteVorzeichen, geschickt: starteGeschickt,
   rechenrahmen: starteRechenrahmen, zahlenstrahl: starteZahlenstrahl, umtauschen: starteUmtauschen, geld: starteGeld, diagramm: starteDiagramm,
   auslegen: starteAuslegen, zerlegen: starteZerlegen, umfang: starteUmfang, einheiten: starteEinheiten,
   netze: starteNetze, quader: starteQuader, ansichten: starteAnsichten,

@@ -314,6 +314,20 @@ export const MENUE = {
           ],
         },
         {
+          id: 'theo',
+          titel: 'Lesen mit Theo',
+          text: 'Das Buch „Der kleine Rabe Theo“ lesen und verstehen',
+          bild: 'theo-ordner',
+          farbe: '#2a6b3f',
+          kinder: [
+            { id: 'buch', titel: 'Das Buch lesen', text: 'Kopfkino, Leselineal, Vorlesen', bild: 'theo-buch', farbe: '#2a6b3f', modul: 'theobuch' },
+            { id: 'fluss', titel: 'Lautlese-Training', text: 'Dreimal lesen – flüssiger werden', bild: 'theo-fluss', farbe: '#23935a', modul: 'theofluss' },
+            { id: 'detektiv', titel: 'Lesedetektiv', text: 'Antwort mit Textbeleg', bild: 'theo-detektiv', farbe: '#1f5fd1', modul: 'theodetektiv' },
+            { id: 'pfad', titel: 'Geschichtenpfad', text: 'Ereignisse ordnen', bild: 'theo-pfad', farbe: '#b07b4a', modul: 'theopfad' },
+            { id: 'figuren', titel: 'Figuren und Gefühle', text: 'Wer sagt das? Gefühlskurve', bild: 'theo-figuren', farbe: '#8e44c9', modul: 'theofiguren' },
+          ],
+        },
+        {
           id: 'schreiben',
           titel: 'Schreiben',
           text: 'Erzählen und argumentieren',

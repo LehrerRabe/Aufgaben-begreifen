@@ -125,6 +125,11 @@ export const JAHRGAENGE = {
   'deutsch.wortschatz.oberbegriffe': { jg: [5, 6], quelle: `${KLP}: Wortbedeutungen ordnen (Ober-/Unterbegriffe selbst nicht genannt)` },
 
   'deutsch.lesen.textmapping': { jg: [5, 6], quelle: `${KLP}: Lesestrategien zielführend einsetzen` },
+  'deutsch.theo.buch': { jg: [5, 6], quelle: `${KLP}: Texte lesen und verstehen, Vorstellungsbilder (Kopfkino)` },
+  'deutsch.theo.fluss': { jg: [5, 6], quelle: `${KLP}: flüssig und sinnbetont vorlesen` },
+  'deutsch.theo.detektiv': { jg: [5, 6], quelle: `${KLP}: Informationen entnehmen, Schlussfolgerungen ziehen, Aussagen mit Textstellen belegen` },
+  'deutsch.theo.pfad': { jg: [5, 6], quelle: `${KLP}: Handlungsverlauf erfassen und wiedergeben` },
+  'deutsch.theo.figuren': { jg: [5, 6], quelle: `${KLP}: Figuren, ihre Beziehungen und Gefühle erschließen` },
 
   'deutsch.schreiben.spannungsberg': { jg: [5, 6], quelle: `${KLP}: Erzählen mit Gestaltungsmitteln (Steigerung, Vorausdeutung, Pointierung)` },
   'deutsch.schreiben.argument': { jg: [5, 6, 7, 8], quelle: `${KLP}: Urteile begründen · KLP Deutsch, erste Stufe Sek I (hier Kl. 7–8): Positionen begründen` },
