@@ -2260,3 +2260,8 @@ a.reiter:hover { border-color: var(--akzent); background: var(--flaeche); }
 .jg-knopf[aria-pressed="true"] { background: var(--akzent); border-color: var(--akzent); color: var(--akzent-text); }
 .suche-info { margin: 0 0 .9rem; color: var(--leise); font-weight: 600; }
 .gedimmt { display: none; }
+
+/* Nachladen der Bausteine (Version 25) */
+.lade-hinweis { text-align: center; color: var(--leise); font: 700 1.1rem var(--schrift); padding: 3rem 1rem; }
+.lade-fehler { max-width: 34rem; margin: 2rem auto; padding: 1.2rem 1.4rem; border: 2px solid var(--schlecht); background: var(--schlecht-sanft); border-radius: 16px; font: 500 1.05rem/1.5 var(--schrift); }
+.fuss { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }

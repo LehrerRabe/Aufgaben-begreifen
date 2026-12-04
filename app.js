@@ -15,119 +15,33 @@ import * as multiplikation from './multiplikation.js';
 import * as division from './division.js';
 import { STUFEN_WA, merkkarteHtml, starte as starteWortarten } from './wortarten.js';
 import { STUFEN_T, zufallsZahl, starteTeiler } from './teiler.js';
-import { starteSieb } from './sieb.js';
 import { STUFEN_PB, zufallsZahlPB, startePrimbaum } from './primbaum.js';
-import { starteGesetze } from './gesetze.js';
-import { startePotenzen } from './potenzen.js';
-import { starteSpiegel } from './spiegel.js';
-import { starteVierecke } from './vierecke.js';
-import { starteKoordinaten } from './koordinaten.js';
-import { starteBruchkreise } from './bruchkreise.js';
-import { starteBruchstreifen } from './bruchstreifen.js';
-import { starteAnteile, starteAnteilWelcher, starteAnteilVom } from './anteile.js';
-import { starteTeilBerechnen, starteGanzesBerechnen } from './bruchteil.js';
-import { starteProzentBruch } from './prozentbruch.js';
-import { starteErweitern, starteKuerzen } from './bruchumformen.js';
-import { starteBruchQuotient, starteBruchStrahl } from './bruchstrahl.js';
-import { starteVorzeichen } from './vorzeichen.js';
-import { starteGeschickt } from './geschickt.js';
-import { starteRechenrahmen } from './rechenrahmen.js';
-import { starteZahlenstrahl } from './zahlenstrahl.js';
-import { starteUmtauschen } from './umtauschen.js';
-import { starteGeld } from './geld.js';
-import { starteDiagramm } from './diagramm.js';
-import { starteAuslegen } from './auslegen.js';
-import { starteZerlegen } from './zerlegen.js';
-import { starteUmfang } from './umfang.js';
-import { starteEinheiten } from './einheiten.js';
-import { starteNetze } from './netze.js';
-import { starteQuader } from './quader.js';
-import { starteAnsichten } from './ansichten.js';
-import { starteSatzglieder } from './satzglieder.js';
-import { starteAbakus } from './abakus.js';
-import { starteKopfPlus, starteKopfMal } from './kopfrechnen.js';
-import { starteTeilen } from './teilen.js';
-import { starteStreifen } from './streifen.js';
-import { starteUnterschied } from './unterschied.js';
-import { starteUeberschlag } from './ueberschlag.js';
-import { starteSchaetzen } from './schaetzen.js';
-import { starteUhr } from './uhr.js';
-import { starteRaum } from './raum.js';
-import { starteDreiecke } from './dreiecke.js';
-import { starteStellenwerttafel } from './stellenwerttafel.js';
-import { starteEinheitentafel } from './einheitentafel.js';
-import { starteSchrittstrahl } from './schrittstrahl.js';
-import { starteWortbausteine } from './wortbausteine.js';
-import { starteNomenprobe } from './nomenprobe.js';
 import { enterSteuerung } from './enter.js';
-import { starteProzent } from './prozent.js';
-import { starteDezimal } from './dezimal.js';
-import { starteDreiformen } from './dreiformen.js';
-import { starteRunden } from './runden.js';
-import { starteBruchDezimal } from './bruchdezimal.js';
-import { startePeriode } from './periode.js';
-import { startePlausibel } from './plausibel.js';
-import { startePlusMinus } from './plusminus.js';
-import { starteZuordnung } from './zuordnung.js';
-import { starteDarstellungen } from './darstellungen.js';
-import { starteAntiprop } from './antiprop.js';
-import { starteGraphenGeschichten } from './graphengeschichten.js';
-import { starteVariablen } from './variablen.js';
-import { starteTerme } from './terme.js';
-import { starteZufall } from './zufall.js';
-import { starteWinkel } from './winkel.js';
-import { starteFelder } from './felder.js';
-import { starteSilbenhaus } from './silbenhaus.js';
-import { starteWortfamilie } from './wortfamilie.js';
-import { starteZeitstrahl } from './zeitstrahl.js';
-import { starteDassDas } from './dassdas.js';
-import { starteTextmapping } from './textmapping.js';
-import { starteTheoBuch, starteTheoFluss, starteTheoDetektiv, starteTheoPfad, starteTheoFiguren } from './theo.js';
-import { starteSatzzug } from './satzzug.js';
-import { starteRede } from './rede.js';
-import { starteKomposita } from './komposita.js';
-import { starteFaelle } from './faelle.js';
-import { starteSteigerung } from './steigerung.js';
-import { starteSatzmelodie } from './satzmelodie.js';
-import { starteWortfeld } from './wortfeld.js';
-import { starteOberbegriffe } from './oberbegriffe.js';
-import { starteVokallaenge } from './vokallaenge.js';
-import { starteSpannungsberg } from './spannungsberg.js';
-import { startePronomen } from './pronomen.js';
-import { starteArgument } from './argument.js';
-import { starteBruchAddition, starteBruchSubtraktion } from './bruchplus.js';
-import { starteBruchMal } from './bruchmal.js';
-import { starteBruchDurch } from './bruchdurch.js';
 
-import { startePozentstreifen, starteKreisdiagramm, starteKommaRutsche, starteDezimalMal, starteDezimalDurch, starteVerhaeltnis } from './werk-prozent.js';
-import { starteMittelwert, starteStabzuege, starteQuersumme, starteMillion, starteSpiegelgerade, starteAlgebraKacheln } from './werk-zahlen.js';
-import { starteWinkelsumme, starteKreuzung, starteZirkel, starteFlaechenUmbau, starteQuadernetz, starteBallonwaage, starteDrehen, starteZweiWuerfel } from './werk-geometrie.js';
-import { starteVerbMagnet, starteAnhaenger, starteScheinwerfer, starteWeichen, starteVerwandlung, starteHoerensagen } from './werk-deutsch.js';
-import { starteWerkzeugkasten, starteSchatzkiste, starteFugen, starteKamera, starteKamerafahrt, startePresse, starteUeberarbeiten } from './werk-deutsch2.js';
-import { starteEchoFlug, starteFluegel, starteKopfkino, startePronomenFaden, starteDomino, starteWeggabelung, starteNebel, starteMobile, starteRabenrat } from './werk-theo.js';
 
-/** Bausteine, die ohne Aufgabenwahl direkt starten. */
+/** Bausteine, die ohne Aufgabenwahl direkt starten: [Datei, Startfunktion].
+    Die Datei wird erst geladen, wenn die Kachel geöffnet wird (weniger Abrufe beim Start). */
 const DIREKT = {
-  theoecho: starteEchoFlug, theofluegel: starteFluegel, theokopfkino: starteKopfkino, theofaden: startePronomenFaden, theodomino: starteDomino, theogabel: starteWeggabelung, theonebel: starteNebel, theomobile: starteMobile, theorabenrat: starteRabenrat,
-  werkzeugkasten: starteWerkzeugkasten, schatzkiste: starteSchatzkiste, fugen: starteFugen, erzaehlkamera: starteKamera, kamerafahrt: starteKamerafahrt, saftpresse: startePresse, ueberarbeiten: starteUeberarbeiten,
-  verbmagnet: starteVerbMagnet, anhaenger: starteAnhaenger, scheinwerfer: starteScheinwerfer, weichen: starteWeichen, verwandlung: starteVerwandlung, hoerensagen: starteHoerensagen,
-  winkelsumme: starteWinkelsumme, kreuzung: starteKreuzung, zirkel: starteZirkel, flaechenumbau: starteFlaechenUmbau, quadernetz: starteQuadernetz, ballonwaage: starteBallonwaage, drehen: starteDrehen, zweiwuerfel: starteZweiWuerfel,
-  mittelwert: starteMittelwert, stabzuege: starteStabzuege, quersumme: starteQuersumme, million: starteMillion, spiegelgerade: starteSpiegelgerade, algebrakacheln: starteAlgebraKacheln,
-  prozentstreifen: startePozentstreifen, kreisdiagramm: starteKreisdiagramm, kommarutsche: starteKommaRutsche, dezimalmal: starteDezimalMal, dezimaldurch: starteDezimalDurch, verhaeltnis: starteVerhaeltnis,
-  bruchplus: starteBruchAddition, bruchminus: starteBruchSubtraktion, bruchmal: starteBruchMal, bruchdurch: starteBruchDurch,
-  sieb: starteSieb, gesetze: starteGesetze, potenzen: startePotenzen,
-  spiegel: starteSpiegel, vierecke: starteVierecke, koordinaten: starteKoordinaten,
-  bruchkreise: starteBruchkreise, bruchstreifen: starteBruchstreifen, anteile: starteAnteile, anteilwelcher: starteAnteilWelcher, anteilvom: starteAnteilVom, erweitern: starteErweitern, kuerzen: starteKuerzen, prozent: starteProzent, dezimal: starteDezimal, dreiformen: starteDreiformen, runden: starteRunden, bruchdezimal: starteBruchDezimal, periode: startePeriode, plausibel: startePlausibel, plusminus: startePlusMinus, zuordnung: starteZuordnung, darstellungen: starteDarstellungen, antiprop: starteAntiprop, graphen: starteGraphenGeschichten, variablen: starteVariablen, terme: starteTerme, zufall: starteZufall, winkel: starteWinkel, felder: starteFelder, silbenhaus: starteSilbenhaus, wortfamilie: starteWortfamilie, zeitstrahl: starteZeitstrahl, dassdas: starteDassDas, textmapping: starteTextmapping, theobuch: starteTheoBuch, theofluss: starteTheoFluss, theodetektiv: starteTheoDetektiv, theopfad: starteTheoPfad, theofiguren: starteTheoFiguren, teilberechnen: starteTeilBerechnen, ganzesberechnen: starteGanzesBerechnen, bruchquotient: starteBruchQuotient, bruchstrahl: starteBruchStrahl, prozentbruch: starteProzentBruch, vorzeichen: starteVorzeichen, geschickt: starteGeschickt,
-  rechenrahmen: starteRechenrahmen, zahlenstrahl: starteZahlenstrahl, umtauschen: starteUmtauschen, geld: starteGeld, diagramm: starteDiagramm,
-  auslegen: starteAuslegen, zerlegen: starteZerlegen, umfang: starteUmfang, einheiten: starteEinheiten,
-  netze: starteNetze, quader: starteQuader, ansichten: starteAnsichten,
-  kopfplus: starteKopfPlus, kopfmal: starteKopfMal,
-  teilen: starteTeilen, streifen: starteStreifen, unterschied: starteUnterschied, ueberschlag: starteUeberschlag,
-  schaetzen: starteSchaetzen, uhr: starteUhr, raum: starteRaum, dreiecke: starteDreiecke,
-  abakus: starteAbakus, stellenwerttafel: starteStellenwerttafel, einheitentafel: starteEinheitentafel, schrittstrahl: starteSchrittstrahl,
-  satzglieder: starteSatzglieder, wortbausteine: starteWortbausteine, nomenprobe: starteNomenprobe,
-  satzzug: starteSatzzug, rede: starteRede, komposita: starteKomposita, faelle: starteFaelle, steigerung: starteSteigerung, satzmelodie: starteSatzmelodie,
-  wortfeld: starteWortfeld, oberbegriffe: starteOberbegriffe, vokallaenge: starteVokallaenge, spannungsberg: starteSpannungsberg, pronomen: startePronomen, argument: starteArgument,
+  theoecho: ['werk-theo.js', 'starteEchoFlug'], theofluegel: ['werk-theo.js', 'starteFluegel'], theokopfkino: ['werk-theo.js', 'starteKopfkino'], theofaden: ['werk-theo.js', 'startePronomenFaden'], theodomino: ['werk-theo.js', 'starteDomino'], theogabel: ['werk-theo.js', 'starteWeggabelung'], theonebel: ['werk-theo.js', 'starteNebel'], theomobile: ['werk-theo.js', 'starteMobile'], theorabenrat: ['werk-theo.js', 'starteRabenrat'],
+  werkzeugkasten: ['werk-deutsch2.js', 'starteWerkzeugkasten'], schatzkiste: ['werk-deutsch2.js', 'starteSchatzkiste'], fugen: ['werk-deutsch2.js', 'starteFugen'], erzaehlkamera: ['werk-deutsch2.js', 'starteKamera'], kamerafahrt: ['werk-deutsch2.js', 'starteKamerafahrt'], saftpresse: ['werk-deutsch2.js', 'startePresse'], ueberarbeiten: ['werk-deutsch2.js', 'starteUeberarbeiten'],
+  verbmagnet: ['werk-deutsch.js', 'starteVerbMagnet'], anhaenger: ['werk-deutsch.js', 'starteAnhaenger'], scheinwerfer: ['werk-deutsch.js', 'starteScheinwerfer'], weichen: ['werk-deutsch.js', 'starteWeichen'], verwandlung: ['werk-deutsch.js', 'starteVerwandlung'], hoerensagen: ['werk-deutsch.js', 'starteHoerensagen'],
+  winkelsumme: ['werk-geometrie.js', 'starteWinkelsumme'], kreuzung: ['werk-geometrie.js', 'starteKreuzung'], zirkel: ['werk-geometrie.js', 'starteZirkel'], flaechenumbau: ['werk-geometrie.js', 'starteFlaechenUmbau'], quadernetz: ['werk-geometrie.js', 'starteQuadernetz'], ballonwaage: ['werk-geometrie.js', 'starteBallonwaage'], drehen: ['werk-geometrie.js', 'starteDrehen'], zweiwuerfel: ['werk-geometrie.js', 'starteZweiWuerfel'],
+  mittelwert: ['werk-zahlen.js', 'starteMittelwert'], stabzuege: ['werk-zahlen.js', 'starteStabzuege'], quersumme: ['werk-zahlen.js', 'starteQuersumme'], million: ['werk-zahlen.js', 'starteMillion'], spiegelgerade: ['werk-zahlen.js', 'starteSpiegelgerade'], algebrakacheln: ['werk-zahlen.js', 'starteAlgebraKacheln'],
+  prozentstreifen: ['werk-prozent.js', 'startePozentstreifen'], kreisdiagramm: ['werk-prozent.js', 'starteKreisdiagramm'], kommarutsche: ['werk-prozent.js', 'starteKommaRutsche'], dezimalmal: ['werk-prozent.js', 'starteDezimalMal'], dezimaldurch: ['werk-prozent.js', 'starteDezimalDurch'], verhaeltnis: ['werk-prozent.js', 'starteVerhaeltnis'],
+  bruchplus: ['bruchplus.js', 'starteBruchAddition'], bruchminus: ['bruchplus.js', 'starteBruchSubtraktion'], bruchmal: ['bruchmal.js', 'starteBruchMal'], bruchdurch: ['bruchdurch.js', 'starteBruchDurch'],
+  sieb: ['sieb.js', 'starteSieb'], gesetze: ['gesetze.js', 'starteGesetze'], potenzen: ['potenzen.js', 'startePotenzen'],
+  spiegel: ['spiegel.js', 'starteSpiegel'], vierecke: ['vierecke.js', 'starteVierecke'], koordinaten: ['koordinaten.js', 'starteKoordinaten'],
+  bruchkreise: ['bruchkreise.js', 'starteBruchkreise'], bruchstreifen: ['bruchstreifen.js', 'starteBruchstreifen'], anteile: ['anteile.js', 'starteAnteile'], anteilwelcher: ['anteile.js', 'starteAnteilWelcher'], anteilvom: ['anteile.js', 'starteAnteilVom'], erweitern: ['bruchumformen.js', 'starteErweitern'], kuerzen: ['bruchumformen.js', 'starteKuerzen'], prozent: ['prozent.js', 'starteProzent'], dezimal: ['dezimal.js', 'starteDezimal'], dreiformen: ['dreiformen.js', 'starteDreiformen'], runden: ['runden.js', 'starteRunden'], bruchdezimal: ['bruchdezimal.js', 'starteBruchDezimal'], periode: ['periode.js', 'startePeriode'], plausibel: ['plausibel.js', 'startePlausibel'], plusminus: ['plusminus.js', 'startePlusMinus'], zuordnung: ['zuordnung.js', 'starteZuordnung'], darstellungen: ['darstellungen.js', 'starteDarstellungen'], antiprop: ['antiprop.js', 'starteAntiprop'], graphen: ['graphengeschichten.js', 'starteGraphenGeschichten'], variablen: ['variablen.js', 'starteVariablen'], terme: ['terme.js', 'starteTerme'], zufall: ['zufall.js', 'starteZufall'], winkel: ['winkel.js', 'starteWinkel'], felder: ['felder.js', 'starteFelder'], silbenhaus: ['silbenhaus.js', 'starteSilbenhaus'], wortfamilie: ['wortfamilie.js', 'starteWortfamilie'], zeitstrahl: ['zeitstrahl.js', 'starteZeitstrahl'], dassdas: ['dassdas.js', 'starteDassDas'], textmapping: ['textmapping.js', 'starteTextmapping'], theobuch: ['theo.js', 'starteTheoBuch'], theofluss: ['theo.js', 'starteTheoFluss'], theodetektiv: ['theo.js', 'starteTheoDetektiv'], theopfad: ['theo.js', 'starteTheoPfad'], theofiguren: ['theo.js', 'starteTheoFiguren'], teilberechnen: ['bruchteil.js', 'starteTeilBerechnen'], ganzesberechnen: ['bruchteil.js', 'starteGanzesBerechnen'], bruchquotient: ['bruchstrahl.js', 'starteBruchQuotient'], bruchstrahl: ['bruchstrahl.js', 'starteBruchStrahl'], prozentbruch: ['prozentbruch.js', 'starteProzentBruch'], vorzeichen: ['vorzeichen.js', 'starteVorzeichen'], geschickt: ['geschickt.js', 'starteGeschickt'],
+  rechenrahmen: ['rechenrahmen.js', 'starteRechenrahmen'], zahlenstrahl: ['zahlenstrahl.js', 'starteZahlenstrahl'], umtauschen: ['umtauschen.js', 'starteUmtauschen'], geld: ['geld.js', 'starteGeld'], diagramm: ['diagramm.js', 'starteDiagramm'],
+  auslegen: ['auslegen.js', 'starteAuslegen'], zerlegen: ['zerlegen.js', 'starteZerlegen'], umfang: ['umfang.js', 'starteUmfang'], einheiten: ['einheiten.js', 'starteEinheiten'],
+  netze: ['netze.js', 'starteNetze'], quader: ['quader.js', 'starteQuader'], ansichten: ['ansichten.js', 'starteAnsichten'],
+  kopfplus: ['kopfrechnen.js', 'starteKopfPlus'], kopfmal: ['kopfrechnen.js', 'starteKopfMal'],
+  teilen: ['teilen.js', 'starteTeilen'], streifen: ['streifen.js', 'starteStreifen'], unterschied: ['unterschied.js', 'starteUnterschied'], ueberschlag: ['ueberschlag.js', 'starteUeberschlag'],
+  schaetzen: ['schaetzen.js', 'starteSchaetzen'], uhr: ['uhr.js', 'starteUhr'], raum: ['raum.js', 'starteRaum'], dreiecke: ['dreiecke.js', 'starteDreiecke'],
+  abakus: ['abakus.js', 'starteAbakus'], stellenwerttafel: ['stellenwerttafel.js', 'starteStellenwerttafel'], einheitentafel: ['einheitentafel.js', 'starteEinheitentafel'], schrittstrahl: ['schrittstrahl.js', 'starteSchrittstrahl'],
+  satzglieder: ['satzglieder.js', 'starteSatzglieder'], wortbausteine: ['wortbausteine.js', 'starteWortbausteine'], nomenprobe: ['nomenprobe.js', 'starteNomenprobe'],
+  satzzug: ['satzzug.js', 'starteSatzzug'], rede: ['rede.js', 'starteRede'], komposita: ['komposita.js', 'starteKomposita'], faelle: ['faelle.js', 'starteFaelle'], steigerung: ['steigerung.js', 'starteSteigerung'], satzmelodie: ['satzmelodie.js', 'starteSatzmelodie'],
+  wortfeld: ['wortfeld.js', 'starteWortfeld'], oberbegriffe: ['oberbegriffe.js', 'starteOberbegriffe'], vokallaenge: ['vokallaenge.js', 'starteVokallaenge'], spannungsberg: ['spannungsberg.js', 'starteSpannungsberg'], pronomen: ['pronomen.js', 'startePronomen'], argument: ['argument.js', 'starteArgument'],
 };
 
 const MODULE = { addition, subtraktion, multiplikation, division };
@@ -242,7 +156,7 @@ function kopf(k, pfad, extra = []) {
   </header>`;
 }
 
-const fuss = () => `<footer class="fuss"><button type="button" class="link-knopf" id="abmelden">Abmelden</button></footer>`;
+const fuss = (teilen = false) => `<footer class="fuss">${teilen ? '<button type="button" class="link-knopf" id="teilen">🔗 Link zu dieser Kachel teilen</button>' : ''}<button type="button" class="link-knopf" id="abmelden">Abmelden</button></footer>`;
 
 function kachel({ href, titel, text, bild, farbe, attrs = '', jg = [], quelle = '', ort = '' }) {
   const tag = href ? 'a' : 'button';
@@ -536,10 +450,23 @@ function zeigeTeilerArbeit(k, pfad) {
   });
 }
 
-function zeigeDirekt(k, pfad, starte) {
+let ladeNr = 0;
+async function zeigeDirekt(k, pfad, [datei, fn]) {
+  const nr = ++ladeNr;
   app.innerHTML = `${kopf(k, pfad)}
-    <main class="seite seite-breit" id="inhalt"></main>${fuss()}`;
-  starte(document.getElementById('inhalt'));
+    <main class="seite seite-breit" id="inhalt"><p class="lade-hinweis">Wird geladen …</p></main>${fuss(true)}`;
+  const inhalt = document.getElementById('inhalt');
+  try {
+    const modul = await import(`./${datei}`);
+    if (nr !== ladeNr) return;            // inzwischen woanders hin getippt
+    inhalt.innerHTML = '';
+    modul[fn](inhalt);
+  } catch (err) {
+    if (nr !== ladeNr) return;
+    console.error(err);
+    inhalt.innerHTML = `<div class="lade-fehler"><p><b>Dieser Baustein konnte nicht geladen werden.</b></p><p>Vielleicht ist die Verbindung gerade schlecht oder der Server bremst kurz. Warte einen Moment und versuche es noch einmal.</p><button type="button" class="kn-gross kn-haupt" id="neu-laden">↻ Noch einmal versuchen</button></div>`;
+    document.getElementById('neu-laden').addEventListener('click', () => location.reload());
+  }
 }
 
 function zeigeBaumWahl(k, pfad) {
@@ -626,7 +553,15 @@ function route() {
   window.scrollTo(0, 0);
 }
 
-document.addEventListener('click', e => {
+document.addEventListener('click', async e => {
+  if (e.target.id === 'teilen') {
+    const url = location.href, titel = document.title;
+    try {
+      if (navigator.share) await navigator.share({ title: titel, url });
+      else { await navigator.clipboard.writeText(url); e.target.textContent = '✓ Link kopiert'; }
+    } catch { /* abgebrochen */ }
+    return;
+  }
   if (e.target.id === 'abmelden') {
     setzeFrei(false);
     location.hash = '';
@@ -635,5 +570,7 @@ document.addEventListener('click', e => {
 });
 
 window.addEventListener('hashchange', route);
+/* Zwischenspeicher auf dem Gerät (sw.js): weniger Abrufe bei GitHub, Bausteine bleiben bei Aussetzern nutzbar. */
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) navigator.serviceWorker.register('sw.js').catch(() => {});
 enterSteuerung();
 route();

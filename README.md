@@ -308,7 +308,8 @@ Neue Bausteine nutzen `geruest.js` (Kopf, Reiter, Sprechblase, Material links, A
 
 ## Dateien
 
-- `index.html`, `app.css`, `app.js` – Gerüst, Zugang, Menü, Navigation
+- `index.html`, `app.css`, `app.js` – Gerüst, Zugang, Menü, Navigation. Bausteine in `DIREKT` stehen als `[Datei, Startfunktion]` und werden erst beim Öffnen der Kachel geladen.
+- `sw.js` – Zwischenspeicher auf dem Gerät (Service Worker): Dateien gelten 3 Stunden, bei Serverproblemen nimmt die App die gespeicherte Fassung. **Nach jeder Änderung `VERSION` in `sw.js` hochzählen**, dann sehen alle Geräte die neue Fassung sofort beim nächsten Öffnen.
 - `arbeitsplatz.js` – Aufgabe, Material, Rechnung und Hilfen verbinden
 - `addition.js`, `subtraktion.js`, `multiplikation.js`, `division.js` – die Rechenarten
 - `material.js` – Perlen (SVG-Bausteine: Stange aus 10 Perlen, Platte aus 100 Perlen, Würfel), Plättchen, Tabletts, Figuren
