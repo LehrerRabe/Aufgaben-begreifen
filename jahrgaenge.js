@@ -175,6 +175,8 @@ export const JAHRGAENGE = {
   'deutsch.theo.nebel': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Lesestrategien (unbekannte Wörter klären)" },
   'deutsch.theo.mobile': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Figuren und ihre Beziehungen untersuchen" },
   'deutsch.theo.rabenrat': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Lesestrategien, über Texte sprechen (reziprokes Lesen als Methode selbst nicht genannt)" },
+  'deutsch.rechtschreibung.dt': { jg: [5], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Rechtschreibstrategien (Verlängern bei Auslautverhärtung)" },
+  'deutsch.satzzeichen.kommatext': { jg: [5, 6], quelle: "KLP Deutsch, Erprobungsstufe (Kl. 5–6): Zeichensetzung (Komma bei Aufzählungen, Satzgefügen, wörtlicher Rede, Anrede)" },
 };
 
 /** Jahrgänge einer Kachel oder (bei Ordnern) aller Kacheln darunter. */

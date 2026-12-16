@@ -3,7 +3,7 @@
    – Gespeicherte Dateien gelten MAX_STUNDEN lang; danach wird neu geladen (Änderungen kommen so spätestens dann an).
    – Antwortet der Server nicht oder bremst (z. B. „Rate limit“), nimmt die App die gespeicherte Datei – auch wenn sie älter ist.
    – Bei jeder neuen Version VERSION hochzählen: Dann wird der alte Speicher sofort gelöscht. */
-const VERSION = '2026-12-04-1';
+const VERSION = '2026-12-16-1';
 const SPEICHER = 'ab-' + VERSION;
 const MAX_STUNDEN = 3;
 

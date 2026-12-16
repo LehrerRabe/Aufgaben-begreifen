@@ -758,6 +758,8 @@ const ZEICHNUNGEN = {
   'theo-nebel': () => `<ellipse cx="300" cy="150" rx="230" ry="70" fill="#fff" opacity=".35"/><ellipse cx="230" cy="130" rx="120" ry="50" fill="#fff" opacity=".35"/>` + zeichen(300, 165, 'Geäst', 60) + zeichen(300, 265, '🔎 ✂ 📖', 40),
   'theo-mobile': () => `<line x1="300" y1="20" x2="300" y2="80" stroke="#fff" stroke-width="4"/><rect x="90" y="80" width="420" height="12" rx="6" fill="#fff" transform="rotate(-6 300 86)"/><line x1="130" y1="100" x2="130" y2="170" stroke="#fff" stroke-width="3"/><line x1="470" y1="70" x2="470" y2="130" stroke="#fff" stroke-width="3"/>` + zeichen(130, 215, '🐦', 50) + zeichen(470, 175, '🦅', 50) + zeichen(300, 270, 'Helfer · Gegner', 28),
   'theo-rabenrat': () => [['#2f63c9','❓',120],['#e8590c','🧃',240],['#13a3a8','🔎',360],['#7a3cc2','🪧',480]].map(([f,e,x])=>`<rect x="${x-50}" y="80" width="100" height="130" rx="14" fill="${f}" stroke="#fff" stroke-width="5"/><text x="${x}" y="160" text-anchor="middle" font-size="46">${e}</text>`).join(''),
+  'd-oder-t': () => zeichen(190, 150, 'Hun?', 70) + zeichen(430, 150, 'Hunde', 70, '#ffd34d') + zeichen(310, 140, '→', 50) + zeichen(300, 255, 'd oder t? Verlängern!', 30),
+  'komma-text': () => `<rect x="80" y="70" width="440" height="150" rx="16" fill="#fff" opacity=".9"/>` + zeichen(300, 135, 'Lea , Tim und Ben', 40, '#374151') + zeichen(300, 195, 'weil · aber · dass', 30, '#6b7280') + zeichen(300, 275, ', , ,', 60),
 };
 
 /** Kopfband einer Kachel. */

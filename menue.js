@@ -302,6 +302,7 @@ export const MENUE = {
             { id: 'satzmelodie', titel: 'Satzarten', text: 'Die Stimmmelodie', bild: 'satzmelodie', farbe: '#13a3a8', modul: 'satzmelodie' },
             { id: 'rede', titel: 'Wörtliche Rede', text: 'Die Sprechblase', bild: 'rede', farbe: '#1f5fd1', modul: 'rede' },
             { id: 'satzzug', titel: 'Komma im Satzgefüge', text: 'Der Satzzug', bild: 'satzzug', farbe: '#23935a', modul: 'satzzug' },
+            { id: 'kommatext', titel: "Kommas im Text", text: "Kommas setzen und die Regel finden", bild: 'komma-text', farbe: '#6b7280', modul: 'kommatext' },
           ],
         },
         {
@@ -319,6 +320,7 @@ export const MENUE = {
             { id: 'werkzeugkasten', titel: "Der Werkzeugkasten", text: "Schwingen, Verlängern, Ableiten, Merken", bild: 'werkzeugkasten', farbe: '#2f6fe4', modul: 'werkzeugkasten' },
             { id: 'schatzkiste', titel: "Merkwörter-Schatzkiste", text: "Anschauen, zuklappen, schreiben – drei Fächer", bild: 'schatzkiste', farbe: '#b07b00', modul: 'schatzkiste' },
             { id: 'fugen', titel: "Wörter an der Fuge", text: "Fahr|rad, Schiff|fahrt – doppelte Buchstaben", bild: 'fugen', farbe: '#e8a317', modul: 'fugen' },
+            { id: 'dt', titel: "d oder t am Wortende?", text: "Verlängern: erst Wörter, dann im Text", bild: 'd-oder-t', farbe: '#2a9d5c', modul: 'dtende' },
           ],
         },
         {

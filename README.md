@@ -347,6 +347,7 @@ Neue Bausteine nutzen `geruest.js` (Kopf, Reiter, Sprechblase, Material links, A
 - `werk-deutsch.js` – Deutsch-Werkstatt Block E: Verb als Magnet, Attribut-Anhänger, Aktiv/Passiv-Scheinwerfer, Verknüpfungs-Weichen, Verwandlungsmaschine, Hörensagen-Brille
 - `werk-deutsch2.js` – Deutsch-Werkstatt Block F: Werkzeugkasten, Merkwörter-Schatzkiste, Morphem-Fugen, Erzähl-Kamera, Kamerafahrt, Saftpresse, Überarbeitungs-Werkstatt (teils mit Theo-Texten und -Bildern)
 - `werk-theo.js` – Lesen mit Theo, Block G: Echo-Flug, Flügelschläge, Kopfkino-Bühne, Pronomen-Faden, Dominokette, Weggabelung, Nebelwörter, Helfer-Gegner-Mobile, Lese-Rabenrat
+- `werk-dt-komma.js` – d oder t am Wortende (Wörter mit Verlängern-Lupe, dann Lückentexte) und Kommas im Text (setzen, dann Regel zuordnen)
 - `menue.js`, `bilder.js`, `hintergrund.js`, `logo.js` – Menü, Kachelbilder, Hintergründe, Icon
 - `manifest.webmanifest`, `icon*.png`, `icon.svg` – für den Home-Bildschirm
 

@@ -22,6 +22,7 @@ import { enterSteuerung } from './enter.js';
 /** Bausteine, die ohne Aufgabenwahl direkt starten: [Datei, Startfunktion].
     Die Datei wird erst geladen, wenn die Kachel geöffnet wird (weniger Abrufe beim Start). */
 const DIREKT = {
+  dtende: ['werk-dt-komma.js', 'starteDT'], kommatext: ['werk-dt-komma.js', 'starteKomma'],
   theoecho: ['werk-theo.js', 'starteEchoFlug'], theofluegel: ['werk-theo.js', 'starteFluegel'], theokopfkino: ['werk-theo.js', 'starteKopfkino'], theofaden: ['werk-theo.js', 'startePronomenFaden'], theodomino: ['werk-theo.js', 'starteDomino'], theogabel: ['werk-theo.js', 'starteWeggabelung'], theonebel: ['werk-theo.js', 'starteNebel'], theomobile: ['werk-theo.js', 'starteMobile'], theorabenrat: ['werk-theo.js', 'starteRabenrat'],
   werkzeugkasten: ['werk-deutsch2.js', 'starteWerkzeugkasten'], schatzkiste: ['werk-deutsch2.js', 'starteSchatzkiste'], fugen: ['werk-deutsch2.js', 'starteFugen'], erzaehlkamera: ['werk-deutsch2.js', 'starteKamera'], kamerafahrt: ['werk-deutsch2.js', 'starteKamerafahrt'], saftpresse: ['werk-deutsch2.js', 'startePresse'], ueberarbeiten: ['werk-deutsch2.js', 'starteUeberarbeiten'],
   verbmagnet: ['werk-deutsch.js', 'starteVerbMagnet'], anhaenger: ['werk-deutsch.js', 'starteAnhaenger'], scheinwerfer: ['werk-deutsch.js', 'starteScheinwerfer'], weichen: ['werk-deutsch.js', 'starteWeichen'], verwandlung: ['werk-deutsch.js', 'starteVerwandlung'], hoerensagen: ['werk-deutsch.js', 'starteHoerensagen'],
