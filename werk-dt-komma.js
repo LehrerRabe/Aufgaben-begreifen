@@ -32,9 +32,9 @@ const DT = [
 ];
 const ART = { n: ['Nomen', 'Mehrzahl bilden'], a: ['Adjektiv', 'vor ein Nomen setzen'], v: ['Verb', 'wir-Form bilden'], s: ['Merkwort', 'Merkhilfe'] };
 const DT_TEXTE = [
-  { titel: 'Ein Abend im Wald', t: 'Am Aben{d|die Abende} ging Tim mit seinem Hun{d|die Hunde} in den Wal{d|die Wälder}. Der Win{d|die Winde} war kal{t|der kalte Wind} und lau{t|der laute Wind}. Plötzlich stan{d|wir standen} ein Reh vor ihnen. Es war gar nicht wil{d|das wilde Reh}. Tim hiel{t|wir hielten} seinen Hun{d|die Hunde} fest und flüsterte: „Sei ganz still!“' },
-  { titel: 'Theo und der Stein', t: 'Theo, der kleine Rabe, hatte einen Freun{d|die Freunde}: die Drossel Leni. Eines Tages fan{d|wir fanden} Leni einen Stein. Er war run{d|der runde Stein} und bun{t|die bunten Steine} und glänzte wie Gel{d|die Gelder}. „Das ist ein Schatz für unser Nest!“, rief Theo. Sei{t|seit wie Zeit} diesem Tag liegt der Stein bei Theo und Leni.' },
-  { titel: 'Im Zeltlager', t: 'Im Sommer fuhr die Klasse ins Zeltlager. Jedes Kin{d|die Kinder} hatte ein eigenes Zel{t|die Zelte}. Zum Frühstück gab es Bro{t|die Brote} mit Marmelade. Abends sangen alle ein Lie{d|die Lieder} am Feuer. Der Mon{d|die Monde} stan{d|wir standen} hoch am Himmel und die Nacht war mil{d|die milde Nacht}.' },
+  { titel: 'Ein Abend im Wald', t: 'Am Aben{d|die Aben^e} ging Tim mit seinem Hun{d|die Hun^e} in den Wal{d|die Wäl^er}. Der Win{d|die Win^e} war kal{t|der kal^e Wind} und lau{t|der lau^e Wind}. Plötzlich stan{d|wir stan^en} ein Reh vor ihnen. Es war gar nicht wil{d|das wil^e Reh}. Tim hiel{t|wir hiel^en} seinen Hun{d|die Hun^e} fest und flüsterte: „Sei ganz still!“' },
+  { titel: 'Theo und der Stein', t: 'Theo, der kleine Rabe, hatte einen Freun{d|die Freun^e}: die Drossel Leni. Eines Tages fan{d|wir fan^en} Leni einen Stein. Er war run{d|der run^e Stein} und bun{t|die bun^en Steine} und glänzte wie Gel{d|die Gel^er}. „Das ist ein Schatz für unser Nest!“, rief Theo. Sei{t|sei^ wie Zei^} diesem Tag liegt der Stein bei Theo und Leni.' },
+  { titel: 'Im Zeltlager', t: 'Im Sommer fuhr die Klasse ins Zeltlager. Jedes Kin{d|die Kin^er} hatte ein eigenes Zel{t|die Zel^e}. Zum Frühstück gab es Bro{t|die Bro^e} mit Marmelade. Abends sangen alle ein Lie{d|die Lie^er} am Feuer. Der Mon{d|die Mon^e} stan{d|wir stan^en} hoch am Himmel und die Nacht war mil{d|die mil^e Nacht}.' },
 ];
 const DT_CSS = `
 .dt-wort { font: 800 2.8rem var(--titel); text-align: center; margin: 1rem 0 .4rem; letter-spacing: .03em; }
@@ -50,20 +50,21 @@ const DT_CSS = `
 .dt-gap button.an { background: var(--info-sanft); border-color: var(--akzent); color: var(--akzent); }
 .dt-gap.richtig button.an { background: var(--gut-sanft); border-color: var(--gut); color: var(--gut); }
 .dt-gap.falsch button.an { background: var(--schlecht-sanft); border-color: var(--schlecht); color: var(--schlecht); }
+.dt-leer { display: inline-block; min-width: .8em; border-bottom: 3px solid currentColor; color: var(--akzent); text-align: center; }
 .dt-hilfe { font: 600 .9rem var(--schrift); color: #2a6f2a; background: var(--gut-sanft); border-radius: 6px; padding: 0 .3rem; margin-left: .2rem; }
 `;
 export function starteDT(root) {
   stil('dt-stil', DT_CSS);
   let modus = 'woerter', a, lupe, schritt, m, versuche;
-  let text, wahl, geprueft;
+  let text, wahl, geprueft, fehler = {};
   const z = zieher(DT), zt = zieher(DT_TEXTE);
   const g = geruest(root, { etikett: 'Rechtschreibung', titel: 'd oder t am Wortende?', knoepfe: kopfKn, reiter: [{ id: 'woerter', titel: 'Wörter', unter: 'verlängern und entscheiden' }, { id: 'text', titel: 'Im Text', unter: 'alle Lücken füllen' }] });
   function neu() {
     m = null;
     if (modus === 'woerter') { a = z(); lupe = false; schritt = 0; versuche = 0; }
-    else { text = zt(); wahl = {}; geprueft = false; }
+    else { text = zt(); wahl = {}; geprueft = false; fehler = {}; }
   }
-  const lupeText = (v, l) => ESC(v).replace('^', `<b>${l}</b>`);
+  const lupeText = (v, l, zeigen) => ESC(v).replaceAll('^', zeigen ? `<b>${l}</b>` : '<span class="dt-leer">_</span>');
   /* Text in Stücke zerlegen: {buchstabe|hilfe} */
   const teile = t => { const st = t.split(/\{([dt])\|([^}]*)\}/), r = []; for (let k = 0; k < st.length; k += 3) { r.push({ s: st[k] }); if (k + 1 < st.length) r.push({ l: st[k + 1], h: st[k + 2], n: k / 3 }); } return r; };
   function links() {
@@ -71,11 +72,11 @@ export function starteDT(root) {
       const [vor, nach] = a.w.split('_');
       return `<p class="wk-aufgabe">Hört man am Ende ein t, kann es trotzdem ein d sein. <b>Verlängere</b> das Wort – dann hörst du es deutlich.</p>
         <p class="dt-wort">${ESC(vor)}<span class="dt-luecke${schritt ? ' ok' : ''}">${schritt ? a.l : '?'}</span>${ESC(nach)}</p>
-        ${lupe ? `<p class="dt-lupe">🔎 ${a.art === 's' ? '' : ART[a.art][1] + ': '}${lupeText(a.v, a.l)}</p>` : '<div class="wk-wahl" style="justify-content:center"><button type="button" class="kn-gross" data-a="lupe">🔎 Verlängern</button></div>'}
+        ${lupe ? `<p class="dt-lupe">🔎 ${a.art === 's' ? '' : ART[a.art][1] + ': '}${lupeText(a.v, a.l, schritt > 0)}</p>${schritt ? '' : '<p class="leise" style="text-align:center">Sprich das lange Wort deutlich. Was hörst du an der Lücke?</p>'}` : '<div class="wk-wahl" style="justify-content:center"><button type="button" class="kn-gross" data-a="lupe">🔎 Verlängern</button></div>'}
         ${schritt ? '' : `<div class="dt-wahl"><button type="button" class="kn-gross" data-l="d">d</button><button type="button" class="kn-gross" data-l="t">t</button></div>`}`;
     }
     return `<p class="wk-aufgabe">„${ESC(text.titel)}“: Setze in jede Lücke d oder t. Tippe auf den Buchstaben.</p>
-      <p class="dt-text">${teile(text.t).map(p => p.s !== undefined ? ESC(p.s) : `<span class="dt-gap${geprueft ? (wahl[p.n] === p.l ? ' richtig' : ' falsch') : ''}">${['d', 't'].map(b => `<button type="button" data-lk="${p.n}" data-b="${b}" class="${wahl[p.n] === b ? 'an' : ''}" aria-label="${b}">${b}</button>`).join('')}</span>${geprueft && wahl[p.n] !== p.l ? `<span class="dt-hilfe">${ESC(p.h)}</span>` : ''}`).join('')}</p>
+      <p class="dt-text">${teile(text.t).map(p => p.s !== undefined ? ESC(p.s) : `<span class="dt-gap${geprueft ? (wahl[p.n] === p.l ? ' richtig' : ' falsch') : ''}">${['d', 't'].map(b => `<button type="button" data-lk="${p.n}" data-b="${b}" class="${wahl[p.n] === b ? 'an' : ''}" aria-label="${b}">${b}</button>`).join('')}</span>${geprueft && wahl[p.n] !== p.l ? `<span class="dt-hilfe">${lupeText(p.h, p.l, (fehler[p.n] || 0) >= 2)}</span>` : ''}`).join('')}</p>
       <div class="gs-pruef"><button type="button" class="kn-gross kn-haupt" data-a="pruefen">✓ Prüfen</button></div>`;
   }
   function rechts() {
@@ -91,8 +92,8 @@ export function starteDT(root) {
     const lb = e.target.closest('[data-l]');
     if (lb && modus === 'woerter' && !schritt) {
       versuche++;
-      if (lb.dataset.l === a.l) { schritt = 1; lupe = true; m = { ok: true, text: `Richtig: ${a.w.replace('_', a.l)}${versuche > 1 ? '' : ' – gleich beim ersten Mal!'}` }; g.sprich(a.art === 's' ? 'Dieses Wort merkst du dir am besten.' : `Verlängert hört man es: ${a.v.replace('^', a.l)}.`, 'fertig'); }
-      else { lupe = true; m = { ok: false, text: 'Hör genau auf das verlängerte Wort.' }; }
+      if (lb.dataset.l === a.l) { schritt = 1; lupe = true; m = { ok: true, text: `Richtig: ${a.w.replace('_', a.l)}${versuche > 1 ? '' : ' – gleich beim ersten Mal!'}` }; g.sprich(a.art === 's' ? 'Dieses Wort merkst du dir am besten.' : `Verlängert hört man es: ${a.v.replaceAll('^', a.l)}.`, 'fertig'); }
+      else { m = { ok: false, text: lupe ? 'Sprich das verlängerte Wort noch einmal ganz deutlich.' : 'Verlängere das Wort zuerst – dann hörst du es.' }; lupe = true; }
       zeichne(); return;
     }
     const gb = e.target.closest('[data-lk]');
@@ -104,7 +105,8 @@ export function starteDT(root) {
       const tt = teile(text.t).filter(p => p.l), fehlt = tt.filter(p => !wahl[p.n]).length, falsch = tt.filter(p => wahl[p.n] && wahl[p.n] !== p.l).length;
       if (fehlt) { m = { ok: false, text: `Es ${fehlt === 1 ? 'ist noch eine Lücke' : `sind noch ${fehlt} Lücken`} leer.` }; zeichne(); return; }
       geprueft = true;
-      m = falsch ? { ok: false, text: `${tt.length - falsch} von ${tt.length} richtig. Bei den roten Lücken steht das verlängerte Wort daneben – korrigiere sie.` } : { ok: true, text: `Alle ${tt.length} Lücken richtig!` };
+      tt.forEach(p => { if (wahl[p.n] !== p.l) fehler[p.n] = (fehler[p.n] || 0) + 1; });
+      m = falsch ? { ok: false, text: `${tt.length - falsch} von ${tt.length} richtig. Bei den roten Lücken steht das verlängerte Wort daneben – sprich es deutlich und korrigiere. Beim nächsten Fehler zeigt es auch den Buchstaben.` } : { ok: true, text: `Alle ${tt.length} Lücken richtig!` };
       zeichne(); if (!falsch) g.sprich('Prima verlängert!', 'fertig');
     }
     if (b.dataset.a === 'neu') { neu(); zeichne(); start_(); }
